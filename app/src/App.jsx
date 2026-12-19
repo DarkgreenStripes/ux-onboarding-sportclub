@@ -146,7 +146,13 @@ function AppContent({ startTour }) {
     if (route === 'S2' && users.length === 0) setRoute('S7')
   }, [route, users.length])
 
-  const navigate = (id) => setRoute(users.length === 0 && id === 'S2' ? 'S7' : id)
+  const navigate = (id) => {
+    if (id === 'S3') {
+      setForm(EMPTY_FORM)
+      setEditingId(null)
+    }
+    setRoute(users.length === 0 && id === 'S2' ? 'S7' : id)
+  }
 
   const resetDemo = async () => {
     await clearOnboardingFlags()

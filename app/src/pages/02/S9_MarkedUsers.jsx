@@ -75,7 +75,7 @@ export default function S9MarkedUsers({
         height={380}
         nestedScrollEnabled
         onToggle={(id) => { if (showO2) onDismissO2(); onToggle(id) }}
-        onLongPress={() => null}
+        onLongPress={onLongPress}
         dragActive={dragActive}
       />
       <Modal visible={showO2} transparent animationType="fade" onRequestClose={onDismissO2}>

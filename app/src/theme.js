@@ -3,6 +3,7 @@ import { StyleSheet } from 'react-native'
 import tokens from './design-tokens.json'
 
 export const colors = tokens
+export const layout = { pageGutter: 20 }
 
 export const s = StyleSheet.create({
   page: {
@@ -17,7 +18,7 @@ export const s = StyleSheet.create({
   content: {
     flexGrow: 1,
     gap: 18,
-    paddingHorizontal: 20,
+    paddingHorizontal: layout.pageGutter,
     paddingTop: 12,
     paddingBottom: 28,
   },

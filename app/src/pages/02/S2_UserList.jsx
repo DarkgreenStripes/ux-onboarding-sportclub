@@ -1,13 +1,14 @@
 // S2 · User list — filters, scrollable grid of all users and O1 spotlight targets.
 import { useState } from 'react'
-import { Modal, Pressable, Text, View } from 'react-native'
+import { Modal, Pressable, Text, useWindowDimensions, View } from 'react-native'
 import { AttachStep } from 'react-native-spotlight-tour'
 import Button from '../../components/atoms/Button'
 import BottomTabs from '../../components/organisms/BottomTabs'
 import SearchFilters from '../../components/molecules/SearchFilters'
 import SelectionGrid from '../../components/organisms/SelectionGrid'
 import ScreenTemplate from '../../components/templates/ScreenTemplate'
-import { s, colors } from '../../theme'
+import { s, colors, layout } from '../../theme'
+import { logLayout } from '../../lib/layout-log'
 
 const TABS = ['Dashboard', 'Notifications', 'Profile', 'MyUsers']
 
@@ -23,6 +24,8 @@ export default function S2UserList({
   o1Active,
   onOpenO1,
 }) {
+  const { width: windowWidth } = useWindowDimensions()
+  const hostWidth = Math.max(0, windowWidth - layout.pageGutter * 2)
   const [helpMenuOpen, setHelpMenuOpen] = useState(false)
   const [draftRole, setDraftRole] = useState('')
   const [draftDate, setDraftDate] = useState('')
@@ -66,8 +69,8 @@ export default function S2UserList({
         />
       }
       footer={
-        <AttachStep index={0} fill>
-          <View style={{ width: '100%' }}>
+        <AttachStep index={0} fill style={{ width: hostWidth }}>
+          <View style={{ width: '100%' }} onLayout={(e) => logLayout('attach-footer', e)}>
             <Button label="+ Add New User" onPress={onAdd} />
           </View>
         </AttachStep>
@@ -100,8 +103,8 @@ export default function S2UserList({
           </Pressable>
         </Modal>
       </View>
-      <AttachStep index={2} fill>
-        <View>
+      <AttachStep index={2} fill style={{ width: hostWidth }}>
+        <View onLayout={(e) => logLayout('attach-filter', e)}>
           <SearchFilters
             query={query}
             onQuery={setQuery}
@@ -122,8 +125,8 @@ export default function S2UserList({
           />
         </View>
       </AttachStep>
-      <AttachStep index={1} fill>
-        <View style={{ width: '100%' }}>
+      <AttachStep index={1} fill style={{ width: hostWidth }}>
+        <View style={{ width: '100%' }} onLayout={(e) => logLayout('attach-grid', e)}>
           <SelectionGrid
             users={filtered}
             selected={[]}

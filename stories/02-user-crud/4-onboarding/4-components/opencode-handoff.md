@@ -1,5 +1,19 @@
 # Handoff to opencode: complete visual redesign
 
+## Correcciones aplicadas desde Claude (19/12/2026)
+
+- S2 now gives each O1 AttachStep host a numeric width:
+  `windowWidth - layout.pageGutter * 2`, with `layout.pageGutter = 20`.
+- Temporary `onLayout` logging was added to S2 footer/filter/grid AttachStep child hosts.
+- S10 derives `allSelected` from props instead of forcing it true.
+- S9 passes its real `onLongPress` callback.
+- The central `navigate` reset clears stale `form`/`editingId` when routing to S3.
+- The 250 ms O1 timing, AttachStep indexes/order, route key, onboarding copy/keys and 2-scroll
+  structure were not changed.
+- Claude's proposed grid refactor (Fase 2, removing percentages) is deferred until Fase 0 widths
+  are measured and the AttachStep-host hypothesis is confirmed/disproved.
+- No emulator fix is claimed; rerun and document measurements before acceptance.
+
 ## Audit de lo nuevo realizado por opencode (2026-12-19)
 
 Este apartado debe prevalecer sobre detalles antiguos del mismo fichero que sean contradictorios.

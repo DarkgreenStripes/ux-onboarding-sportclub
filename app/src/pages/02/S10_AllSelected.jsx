@@ -11,7 +11,7 @@ import { s } from '../../theme'
 
 const TABS = ['Dashboard', 'Notifications', 'Profile', 'MyUsers']
 
-export default function S10AllSelected({ navigate, users, selected, onToggle, onLongPress, onSelectAll, onMassDelete }) {
+export default function S10AllSelected({ navigate, users, selected, onToggle, onLongPress, onSelectAll, onMassDelete, allSelected }) {
   return (
     <ScreenTemplate
       id="S10 · All selected"
@@ -41,7 +41,7 @@ export default function S10AllSelected({ navigate, users, selected, onToggle, on
         onSearch={() => null}
         roleOptions={['Owner', 'Coach', 'Athlete', 'Staff', 'Admin', 'Regular user']}
       />
-      <SelectAllButton allSelected onPress={onSelectAll} />
+      <SelectAllButton allSelected={allSelected} onPress={onSelectAll} />
       <SelectionGrid users={users} selected={selected} selectionMode onToggle={onToggle} onLongPress={onLongPress} />
     </ScreenTemplate>
   )
