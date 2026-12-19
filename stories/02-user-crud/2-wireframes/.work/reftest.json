@@ -1,0 +1,5 @@
+[
+ {"command":"file.open","params":{"path":"/home/sara/Documentos/Proyecto predeterminado/UserStories_Project/Onboarding/Ghegoiu_Sara/stories/02-user-crud/2-wireframes/final/storyboard.figcraft"}},
+ {"command":"node.create","as":"f","params":{"type":"frame","x":5000,"y":0,"width":10,"height":10,"name":"RefTest","props":{"fill":"none"}}},
+ {"command":"node.create","params":{"type":"text","parent":{"$ref":"f"},"x":0,"y":0,"text":"ok","name":"RefText","props":{"fontSize":10}}}
+]

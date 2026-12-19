@@ -1,0 +1,31 @@
+Complete visual redesign emulator session
+Date: 2026-12-18
+
+Project:
+/home/sara/Documentos/Proyecto predeterminado/UserStories_Project/Onboarding/Ghegoiu_Sara
+
+Configuration:
+- Android emulator emulator-5554
+- Expo Go host.exp.exponent
+- ADB reverse tcp:8081 tcp:8081
+- Opened exp://127.0.0.1:8081
+
+Results:
+- Expo Doctor passed 20/20 checks.
+- Android development bundles compiled successfully after the redesign.
+- Expo Go rendered US1 S1 as a full-width native app surface.
+- No nested phone frame, fake 9:41 status row or permanent demo toolbar was present.
+- Saved real app capture:
+  4-components/screenshots/US1_S1_redesign_emulator.png
+
+Design changes:
+- DESIGN.md updated to SportClub · Field Notes 2.0.
+- Warm canvas/surface palette, deep green primary, lime accent, native rounded surfaces.
+- PhoneShell changed from phone-mock frame to full-width native layout.
+- App-level demo toolbar removed; story/reset/onboarding controls moved through Help.
+
+Not certified:
+- Full O1/O2/O3 transition sequence.
+- Full S9/S10/S11 interaction sequence.
+- Every US1/US2 screen was not captured in this session.
+- Expo Go developer overlays are external and not app UI.

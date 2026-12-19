@@ -1,0 +1,21 @@
+Step 4 Expo session
+Date: 2026-12-18
+
+Workspace:
+/home/sara/Documentos/Proyecto predeterminado/UserStories_Project/Onboarding/Ghegoiu_Sara
+
+Commands and results:
+- npx expo start --offline --non-interactive
+  Metro started and reported: "Waiting on http://localhost:8081"
+- curl http://localhost:8081/status
+  packager-status:running
+- Android bundle request:
+  curl http://localhost:8081/index.bundle?platform=android&dev=true&minify=false
+  completed successfully (4,959,641 bytes).
+- Policy checks:
+  no source .ts/.tsx files found;
+  no hex values found in app/src/components;
+  no prohibited data/page/navigation imports found in components.
+
+Environment limitation:
+No physical Expo Go device or mobile automation bridge was available in this session, so real-device interaction, photos, and Expo Go QR scanning could not be performed. Source was bundle-validated on Metro.

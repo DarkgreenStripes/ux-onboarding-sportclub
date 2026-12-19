@@ -1,0 +1,21 @@
+persistent US1 navigation session
+Date: 2026-12-18
+
+Requested correction:
+- US2 is the default app/primary scope.
+- A compact US1 button remains visible at top-left on every screen.
+- US1 is a consultation shortcut, not the default route.
+- Reset demo returns to US2 S1.
+
+Implemented:
+- app/src/App.jsx default story changed to "02".
+- app/src/App.jsx reset destination changed to US2 S1.
+- A persistent 44 px top navigation area was added with a compact US1 button.
+- The US1 button is outside the routed Page and remains rendered while switching screens.
+
+Validation:
+- Expo Doctor 20/20 passed.
+- Android Metro bundle compiled successfully.
+- Android emulator emulator-5554 rendered Expo Go with US2 S1 and the persistent US1 button.
+- Saved capture:
+  4-components/screenshots/US2_S1_persistent_US1_emulator.png

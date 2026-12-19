@@ -1,0 +1,27 @@
+Android emulator and Expo Go session
+Date: 2026-12-18
+
+Emulator:
+- adb device emulator-5554
+- Expo Go package host.exp.exponent installed
+
+Metro:
+- expo start --offline --port 8081
+- adb reverse tcp:8081 tcp:8081
+- Opened exp://127.0.0.1:8081 explicitly in Expo Go
+
+Observed mobile layout:
+- The app rendered in Expo Go on the Android emulator.
+- The status bar and app toolbar need explicit separation; app root status-bar spacing was
+  added and the demo toolbar was converted from wrapping to horizontal scrolling.
+- The frame remained within the emulator viewport and the US1 and US2 S1 layouts rendered.
+- Expo Go's floating developer-tools gear and status indicators are external overlays.
+
+Captured:
+- 4-components/screenshots/S1_mobile_emulator.png
+- 4-components/screenshots/US2_S1_mobile_emulator.png
+
+Not claimed:
+- Complete interaction of every S/O flow was not certified in this session.
+- S9/S10/S11 and O1/O2/O3 emulator captures were not produced in this session.
+- No QR/physical-phone test was performed.

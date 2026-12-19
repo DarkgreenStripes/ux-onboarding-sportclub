@@ -1,0 +1,9 @@
+[
+ {"command":"file.open","params":{"path":"/home/sara/Documentos/Proyecto predeterminado/UserStories_Project/Onboarding/Ghegoiu_Sara/stories/02-user-crud/2-wireframes/final/storyboard.figcraft"}},
+ {"command":"node.find","params":{"name":"S1","type":"FRAME"}},
+ {"command":"node.find","params":{"name":"S2","type":"FRAME"}},
+ {"command":"node.find","params":{"name":"S9","type":"FRAME"}},
+ {"command":"node.get","params":{"id":3,"fields":["name","x","y","width","height","children"]}},
+ {"command":"node.get","params":{"id":12,"fields":["name","x","y","width","height"]}},
+ {"command":"node.get","params":{"id":390,"fields":["name","x","y","width","height"]}}
+]

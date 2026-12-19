@@ -1,0 +1,5 @@
+[
+  { "id": 1, "title": "Club news", "body": "Latest updates and announcements from the club." },
+  { "id": 2, "title": "Training sessions", "body": "This week's training sessions and matches." },
+  { "id": 3, "title": "Your profile", "body": "Review your sports profile before the next match." }
+]

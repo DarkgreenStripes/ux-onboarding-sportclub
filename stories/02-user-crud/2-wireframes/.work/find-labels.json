@@ -1,0 +1,1 @@
+[{"command": "file.open", "params": {"path": "final/storyboard.figcraft"}}, {"command": "node.find", "params": {"name": "Nota "}}, {"command": "node.find", "params": {"name": "Punta "}}, {"command": "node.find", "params": {"name": "Etiqueta "}}, {"command": "node.find", "params": {"name": "Flecha"}}]

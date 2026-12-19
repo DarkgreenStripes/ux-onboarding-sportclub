@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "SportClub Onboarding",
+    "slug": "sportclub-onboarding",
+    "description": "Expo Go demo of UserStory 2 with O1, O2 and O3 onboarding",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"]
+  }
+}

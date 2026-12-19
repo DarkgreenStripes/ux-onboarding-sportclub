@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Antonio", "lastName": "Lobato", "email": "antonio@club.com", "joinDate": "20/06/2026", "role": "Staff" },
+  { "id": 2, "name": "Lolita", "lastName": "Flores", "email": "lolita@club.com", "joinDate": "20/07/2026", "role": "Admin" },
+  { "id": 3, "name": "Peter", "lastName": "Sanchez", "email": "peter@club.com", "joinDate": "11/07/2026", "role": "Athlete" },
+  { "id": 4, "name": "Martha", "lastName": "Rios", "email": "martha@club.com", "joinDate": "02/09/2026", "role": "Coach" },
+  { "id": 5, "name": "Javier", "lastName": "Ruiz", "email": "javier@club.com", "joinDate": "15/09/2026", "role": "Staff" },
+  { "id": 6, "name": "Lucy", "lastName": "Fernandez", "email": "lucy@club.com", "joinDate": "28/09/2026", "role": "Athlete" },
+  { "id": 7, "name": "Andrew", "lastName": "Molina", "email": "andrew@club.com", "joinDate": "03/10/2026", "role": "Coach" },
+  { "id": 8, "name": "Carmen", "lastName": "Ortega", "email": "carmen@club.com", "joinDate": "17/10/2026", "role": "Admin" }
+]

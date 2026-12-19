@@ -1,0 +1,19 @@
+S2 selection storyboard correction
+Date: 2026-12-18
+
+Correction requested:
+- Remove the permanent "Selection mode" button from US2 S2.
+- Normal profile tap remains the profile-open action.
+- Long press on a profile selects that profile and enters the marked state.
+- The checkbox/Select all control appears in the marked/all-selected state, following S9/S10.
+
+Implemented:
+- S2_UserList.jsx no longer renders Selection mode.
+- S2 SelectionGrid receives the page long-press callback.
+- AppContent route logic sends S2 long press to S9 with the pressed profile selected.
+- SelectAllButton is now a checkbox with adjacent "Select all" text.
+
+Validation:
+- Expo Doctor 20/20 passed.
+- Android bundle compiled successfully.
+- Source check confirmed "Selection mode" no longer appears in app/src.

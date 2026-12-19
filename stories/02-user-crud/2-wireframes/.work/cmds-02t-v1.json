@@ -1,0 +1,6120 @@
+[
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Storyboard 02 CRUD v1",
+      "x": 0,
+      "y": 0,
+      "width": 3640,
+      "height": 1060,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "x": 40,
+      "y": 140,
+      "width": 360,
+      "height": 800,
+      "name": "S1",
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 3,
+      "x": 140,
+      "y": 110,
+      "width": 80,
+      "height": 80,
+      "name": "Logo grande",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 3,
+      "x": 0,
+      "y": 0,
+      "name": "Logo grande X1",
+      "path": "M140 110 L220 190",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 3,
+      "x": 0,
+      "y": 0,
+      "name": "Logo grande X2",
+      "path": "M220 110 L140 190",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 150,
+      "y": 140,
+      "width": 60,
+      "name": "Logo grande texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 0,
+      "y": 200,
+      "width": 360,
+      "name": "Club name grande",
+      "text": "Club name",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 24,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "textAlign": "center",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 0,
+      "y": 234,
+      "width": 360,
+      "name": "Eslogan",
+      "text": "Your reliable club managing app",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 20,
+      "y": 260,
+      "width": 320,
+      "name": "Titulo S1",
+      "text": "S1 · Owner home",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 3,
+      "x": 0,
+      "y": 0,
+      "name": "Separador S1",
+      "path": "M20 292 L340 292",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "x": 440,
+      "y": 140,
+      "width": 360,
+      "height": 800,
+      "name": "S2",
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 20,
+      "y": 12,
+      "width": 40,
+      "height": 40,
+      "name": "Logo",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 12,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X1",
+      "path": "M20 12 L60 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 12,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X2",
+      "path": "M60 12 L20 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 24,
+      "y": 26,
+      "width": 32,
+      "name": "Logo texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 70,
+      "y": 20,
+      "width": 200,
+      "name": "Marca",
+      "text": "SportClub",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 20,
+      "y": 66,
+      "width": 320,
+      "name": "Titulo S2",
+      "text": "S2 · User list",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 12,
+      "x": 0,
+      "y": 0,
+      "name": "Separador S2",
+      "path": "M20 94 L340 94",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 12,
+      "x": 0,
+      "y": 756,
+      "width": 360,
+      "height": 44,
+      "name": "Barra de tabs",
+      "props": {
+        "fill": "#111827",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 20,
+      "x": 46,
+      "y": 7,
+      "name": "Icono Dashboard",
+      "path": "M7 4 L2 8 H4 V14 H10 V8 H12 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 20,
+      "x": 12,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Dashboard",
+      "text": "Dashboard",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 20,
+      "x": 131,
+      "y": 7,
+      "name": "Icono Notifications",
+      "path": "M4 12 V7 A4 4 0 0 1 12 7 V12 L14 14 H2 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 20,
+      "x": 97,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Notifications",
+      "text": "Notifications",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 20,
+      "x": 216,
+      "y": 7,
+      "name": "Icono Profile",
+      "path": "M8 3 A3 3 0 1 0 8 9 A3 3 0 1 0 8 3 M2 14 C2 10 5 9 8 9 C11 9 14 10 14 14",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 20,
+      "x": 182,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Profile",
+      "text": "Profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 20,
+      "x": 301,
+      "y": 7,
+      "name": "Icono MyUsers",
+      "path": "M5 4 A3 3 0 1 0 5 10 A3 3 0 1 0 5 4 M11 5 A3 3 0 1 0 11 11 A3 3 0 1 0 11 5",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#FFFFFF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 20,
+      "x": 267,
+      "y": 26,
+      "width": 80,
+      "name": "Tab MyUsers",
+      "text": "MyUsers",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#FFFFFF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "x": 840,
+      "y": 140,
+      "width": 360,
+      "height": 800,
+      "name": "S3",
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 29,
+      "x": 20,
+      "y": 12,
+      "width": 40,
+      "height": 40,
+      "name": "Logo",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 29,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X1",
+      "path": "M20 12 L60 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 29,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X2",
+      "path": "M60 12 L20 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 24,
+      "y": 26,
+      "width": 32,
+      "name": "Logo texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 70,
+      "y": 20,
+      "width": 200,
+      "name": "Marca",
+      "text": "SportClub",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 20,
+      "y": 66,
+      "width": 320,
+      "name": "Titulo S3",
+      "text": "S3 · Add user",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 29,
+      "x": 0,
+      "y": 0,
+      "name": "Separador S3",
+      "path": "M20 94 L340 94",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 29,
+      "x": 0,
+      "y": 756,
+      "width": 360,
+      "height": 44,
+      "name": "Barra de tabs",
+      "props": {
+        "fill": "#111827",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 37,
+      "x": 46,
+      "y": 7,
+      "name": "Icono Dashboard",
+      "path": "M7 4 L2 8 H4 V14 H10 V8 H12 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 37,
+      "x": 12,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Dashboard",
+      "text": "Dashboard",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 37,
+      "x": 131,
+      "y": 7,
+      "name": "Icono Notifications",
+      "path": "M4 12 V7 A4 4 0 0 1 12 7 V12 L14 14 H2 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 37,
+      "x": 97,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Notifications",
+      "text": "Notifications",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 37,
+      "x": 216,
+      "y": 7,
+      "name": "Icono Profile",
+      "path": "M8 3 A3 3 0 1 0 8 9 A3 3 0 1 0 8 3 M2 14 C2 10 5 9 8 9 C11 9 14 10 14 14",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 37,
+      "x": 182,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Profile",
+      "text": "Profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 37,
+      "x": 301,
+      "y": 7,
+      "name": "Icono MyUsers",
+      "path": "M5 4 A3 3 0 1 0 5 10 A3 3 0 1 0 5 4 M11 5 A3 3 0 1 0 11 11 A3 3 0 1 0 11 5",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#FFFFFF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 37,
+      "x": 267,
+      "y": 26,
+      "width": 80,
+      "name": "Tab MyUsers",
+      "text": "MyUsers",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#FFFFFF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "x": 1240,
+      "y": 140,
+      "width": 360,
+      "height": 800,
+      "name": "E1",
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 46,
+      "x": 20,
+      "y": 12,
+      "width": 40,
+      "height": 40,
+      "name": "Logo",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 46,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X1",
+      "path": "M20 12 L60 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 46,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X2",
+      "path": "M60 12 L20 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 24,
+      "y": 26,
+      "width": 32,
+      "name": "Logo texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 70,
+      "y": 20,
+      "width": 200,
+      "name": "Marca",
+      "text": "SportClub",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 20,
+      "y": 66,
+      "width": 320,
+      "name": "Titulo E1",
+      "text": "E1 · Validation errors",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 46,
+      "x": 0,
+      "y": 0,
+      "name": "Separador E1",
+      "path": "M20 94 L340 94",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 46,
+      "x": 0,
+      "y": 756,
+      "width": 360,
+      "height": 44,
+      "name": "Barra de tabs",
+      "props": {
+        "fill": "#111827",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 54,
+      "x": 46,
+      "y": 7,
+      "name": "Icono Dashboard",
+      "path": "M7 4 L2 8 H4 V14 H10 V8 H12 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 54,
+      "x": 12,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Dashboard",
+      "text": "Dashboard",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 54,
+      "x": 131,
+      "y": 7,
+      "name": "Icono Notifications",
+      "path": "M4 12 V7 A4 4 0 0 1 12 7 V12 L14 14 H2 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 54,
+      "x": 97,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Notifications",
+      "text": "Notifications",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 54,
+      "x": 216,
+      "y": 7,
+      "name": "Icono Profile",
+      "path": "M8 3 A3 3 0 1 0 8 9 A3 3 0 1 0 8 3 M2 14 C2 10 5 9 8 9 C11 9 14 10 14 14",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 54,
+      "x": 182,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Profile",
+      "text": "Profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 54,
+      "x": 301,
+      "y": 7,
+      "name": "Icono MyUsers",
+      "path": "M5 4 A3 3 0 1 0 5 10 A3 3 0 1 0 5 4 M11 5 A3 3 0 1 0 11 11 A3 3 0 1 0 11 5",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#FFFFFF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 54,
+      "x": 267,
+      "y": 26,
+      "width": 80,
+      "name": "Tab MyUsers",
+      "text": "MyUsers",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#FFFFFF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "x": 1640,
+      "y": 140,
+      "width": 360,
+      "height": 800,
+      "name": "S4",
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 63,
+      "x": 20,
+      "y": 12,
+      "width": 40,
+      "height": 40,
+      "name": "Logo",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 63,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X1",
+      "path": "M20 12 L60 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 63,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X2",
+      "path": "M60 12 L20 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 24,
+      "y": 26,
+      "width": 32,
+      "name": "Logo texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 70,
+      "y": 20,
+      "width": 200,
+      "name": "Marca",
+      "text": "SportClub",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 20,
+      "y": 66,
+      "width": 320,
+      "name": "Titulo S4",
+      "text": "S4 · User profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 63,
+      "x": 0,
+      "y": 0,
+      "name": "Separador S4",
+      "path": "M20 94 L340 94",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 63,
+      "x": 0,
+      "y": 756,
+      "width": 360,
+      "height": 44,
+      "name": "Barra de tabs",
+      "props": {
+        "fill": "#111827",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 71,
+      "x": 46,
+      "y": 7,
+      "name": "Icono Dashboard",
+      "path": "M7 4 L2 8 H4 V14 H10 V8 H12 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 71,
+      "x": 12,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Dashboard",
+      "text": "Dashboard",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 71,
+      "x": 131,
+      "y": 7,
+      "name": "Icono Notifications",
+      "path": "M4 12 V7 A4 4 0 0 1 12 7 V12 L14 14 H2 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 71,
+      "x": 97,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Notifications",
+      "text": "Notifications",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 71,
+      "x": 216,
+      "y": 7,
+      "name": "Icono Profile",
+      "path": "M8 3 A3 3 0 1 0 8 9 A3 3 0 1 0 8 3 M2 14 C2 10 5 9 8 9 C11 9 14 10 14 14",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 71,
+      "x": 182,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Profile",
+      "text": "Profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 71,
+      "x": 301,
+      "y": 7,
+      "name": "Icono MyUsers",
+      "path": "M5 4 A3 3 0 1 0 5 10 A3 3 0 1 0 5 4 M11 5 A3 3 0 1 0 11 11 A3 3 0 1 0 11 5",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#FFFFFF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 71,
+      "x": 267,
+      "y": 26,
+      "width": 80,
+      "name": "Tab MyUsers",
+      "text": "MyUsers",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#FFFFFF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "x": 2040,
+      "y": 140,
+      "width": 360,
+      "height": 800,
+      "name": "S5",
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 80,
+      "x": 20,
+      "y": 12,
+      "width": 40,
+      "height": 40,
+      "name": "Logo",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 80,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X1",
+      "path": "M20 12 L60 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 80,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X2",
+      "path": "M60 12 L20 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 24,
+      "y": 26,
+      "width": 32,
+      "name": "Logo texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 70,
+      "y": 20,
+      "width": 200,
+      "name": "Marca",
+      "text": "SportClub",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 20,
+      "y": 66,
+      "width": 320,
+      "name": "Titulo S5",
+      "text": "S5 · Edit user",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 80,
+      "x": 0,
+      "y": 0,
+      "name": "Separador S5",
+      "path": "M20 94 L340 94",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 80,
+      "x": 0,
+      "y": 756,
+      "width": 360,
+      "height": 44,
+      "name": "Barra de tabs",
+      "props": {
+        "fill": "#111827",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 88,
+      "x": 46,
+      "y": 7,
+      "name": "Icono Dashboard",
+      "path": "M7 4 L2 8 H4 V14 H10 V8 H12 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 88,
+      "x": 12,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Dashboard",
+      "text": "Dashboard",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 88,
+      "x": 131,
+      "y": 7,
+      "name": "Icono Notifications",
+      "path": "M4 12 V7 A4 4 0 0 1 12 7 V12 L14 14 H2 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 88,
+      "x": 97,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Notifications",
+      "text": "Notifications",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 88,
+      "x": 216,
+      "y": 7,
+      "name": "Icono Profile",
+      "path": "M8 3 A3 3 0 1 0 8 9 A3 3 0 1 0 8 3 M2 14 C2 10 5 9 8 9 C11 9 14 10 14 14",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 88,
+      "x": 182,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Profile",
+      "text": "Profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 88,
+      "x": 301,
+      "y": 7,
+      "name": "Icono MyUsers",
+      "path": "M5 4 A3 3 0 1 0 5 10 A3 3 0 1 0 5 4 M11 5 A3 3 0 1 0 11 11 A3 3 0 1 0 11 5",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#FFFFFF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 88,
+      "x": 267,
+      "y": 26,
+      "width": 80,
+      "name": "Tab MyUsers",
+      "text": "MyUsers",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#FFFFFF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "x": 2440,
+      "y": 140,
+      "width": 360,
+      "height": 800,
+      "name": "S6",
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 97,
+      "x": 20,
+      "y": 12,
+      "width": 40,
+      "height": 40,
+      "name": "Logo",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 97,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X1",
+      "path": "M20 12 L60 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 97,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X2",
+      "path": "M60 12 L20 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 24,
+      "y": 26,
+      "width": 32,
+      "name": "Logo texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 70,
+      "y": 20,
+      "width": 200,
+      "name": "Marca",
+      "text": "SportClub",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 20,
+      "y": 66,
+      "width": 320,
+      "name": "Titulo S6",
+      "text": "S6 · No results",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 97,
+      "x": 0,
+      "y": 0,
+      "name": "Separador S6",
+      "path": "M20 94 L340 94",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 97,
+      "x": 0,
+      "y": 756,
+      "width": 360,
+      "height": 44,
+      "name": "Barra de tabs",
+      "props": {
+        "fill": "#111827",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 105,
+      "x": 46,
+      "y": 7,
+      "name": "Icono Dashboard",
+      "path": "M7 4 L2 8 H4 V14 H10 V8 H12 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 105,
+      "x": 12,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Dashboard",
+      "text": "Dashboard",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 105,
+      "x": 131,
+      "y": 7,
+      "name": "Icono Notifications",
+      "path": "M4 12 V7 A4 4 0 0 1 12 7 V12 L14 14 H2 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 105,
+      "x": 97,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Notifications",
+      "text": "Notifications",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 105,
+      "x": 216,
+      "y": 7,
+      "name": "Icono Profile",
+      "path": "M8 3 A3 3 0 1 0 8 9 A3 3 0 1 0 8 3 M2 14 C2 10 5 9 8 9 C11 9 14 10 14 14",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 105,
+      "x": 182,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Profile",
+      "text": "Profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 105,
+      "x": 301,
+      "y": 7,
+      "name": "Icono MyUsers",
+      "path": "M5 4 A3 3 0 1 0 5 10 A3 3 0 1 0 5 4 M11 5 A3 3 0 1 0 11 11 A3 3 0 1 0 11 5",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#FFFFFF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 105,
+      "x": 267,
+      "y": 26,
+      "width": 80,
+      "name": "Tab MyUsers",
+      "text": "MyUsers",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#FFFFFF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "x": 2840,
+      "y": 140,
+      "width": 360,
+      "height": 800,
+      "name": "S7",
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 114,
+      "x": 20,
+      "y": 12,
+      "width": 40,
+      "height": 40,
+      "name": "Logo",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 114,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X1",
+      "path": "M20 12 L60 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 114,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X2",
+      "path": "M60 12 L20 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 114,
+      "x": 24,
+      "y": 26,
+      "width": 32,
+      "name": "Logo texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 114,
+      "x": 70,
+      "y": 20,
+      "width": 200,
+      "name": "Marca",
+      "text": "SportClub",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 114,
+      "x": 20,
+      "y": 66,
+      "width": 320,
+      "name": "Titulo S7",
+      "text": "S7 · No users",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 114,
+      "x": 0,
+      "y": 0,
+      "name": "Separador S7",
+      "path": "M20 94 L340 94",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 114,
+      "x": 0,
+      "y": 756,
+      "width": 360,
+      "height": 44,
+      "name": "Barra de tabs",
+      "props": {
+        "fill": "#111827",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 122,
+      "x": 46,
+      "y": 7,
+      "name": "Icono Dashboard",
+      "path": "M7 4 L2 8 H4 V14 H10 V8 H12 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 122,
+      "x": 12,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Dashboard",
+      "text": "Dashboard",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 122,
+      "x": 131,
+      "y": 7,
+      "name": "Icono Notifications",
+      "path": "M4 12 V7 A4 4 0 0 1 12 7 V12 L14 14 H2 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 122,
+      "x": 97,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Notifications",
+      "text": "Notifications",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 122,
+      "x": 216,
+      "y": 7,
+      "name": "Icono Profile",
+      "path": "M8 3 A3 3 0 1 0 8 9 A3 3 0 1 0 8 3 M2 14 C2 10 5 9 8 9 C11 9 14 10 14 14",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 122,
+      "x": 182,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Profile",
+      "text": "Profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 122,
+      "x": 301,
+      "y": 7,
+      "name": "Icono MyUsers",
+      "path": "M5 4 A3 3 0 1 0 5 10 A3 3 0 1 0 5 4 M11 5 A3 3 0 1 0 11 11 A3 3 0 1 0 11 5",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#FFFFFF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 122,
+      "x": 267,
+      "y": 26,
+      "width": 80,
+      "name": "Tab MyUsers",
+      "text": "MyUsers",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#FFFFFF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "x": 3240,
+      "y": 140,
+      "width": 360,
+      "height": 800,
+      "name": "S8",
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 131,
+      "x": 20,
+      "y": 12,
+      "width": 40,
+      "height": 40,
+      "name": "Logo",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 131,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X1",
+      "path": "M20 12 L60 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 131,
+      "x": 0,
+      "y": 0,
+      "name": "Logo X2",
+      "path": "M60 12 L20 52",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 131,
+      "x": 24,
+      "y": 26,
+      "width": 32,
+      "name": "Logo texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 131,
+      "x": 70,
+      "y": 20,
+      "width": 200,
+      "name": "Marca",
+      "text": "SportClub",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 131,
+      "x": 20,
+      "y": 66,
+      "width": 320,
+      "name": "Titulo S8",
+      "text": "S8 · Delete confirmation",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 131,
+      "x": 0,
+      "y": 0,
+      "name": "Separador S8",
+      "path": "M20 94 L340 94",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 131,
+      "x": 0,
+      "y": 756,
+      "width": 360,
+      "height": 44,
+      "name": "Barra de tabs",
+      "props": {
+        "fill": "#111827",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 139,
+      "x": 46,
+      "y": 7,
+      "name": "Icono Dashboard",
+      "path": "M7 4 L2 8 H4 V14 H10 V8 H12 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 139,
+      "x": 12,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Dashboard",
+      "text": "Dashboard",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 139,
+      "x": 131,
+      "y": 7,
+      "name": "Icono Notifications",
+      "path": "M4 12 V7 A4 4 0 0 1 12 7 V12 L14 14 H2 Z",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 139,
+      "x": 97,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Notifications",
+      "text": "Notifications",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 139,
+      "x": 216,
+      "y": 7,
+      "name": "Icono Profile",
+      "path": "M8 3 A3 3 0 1 0 8 9 A3 3 0 1 0 8 3 M2 14 C2 10 5 9 8 9 C11 9 14 10 14 14",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#9CA3AF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 139,
+      "x": 182,
+      "y": 26,
+      "width": 80,
+      "name": "Tab Profile",
+      "text": "Profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#9CA3AF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 139,
+      "x": 301,
+      "y": 7,
+      "name": "Icono MyUsers",
+      "path": "M5 4 A3 3 0 1 0 5 10 A3 3 0 1 0 5 4 M11 5 A3 3 0 1 0 11 11 A3 3 0 1 0 11 5",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#FFFFFF"
+          }
+        ],
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 139,
+      "x": 267,
+      "y": 26,
+      "width": 80,
+      "name": "Tab MyUsers",
+      "text": "MyUsers",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#FFFFFF",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 0,
+      "y": 320,
+      "width": 360,
+      "name": "Saludo",
+      "text": "Hello {Owner}. What do you feel like doing today?",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 3,
+      "x": 20,
+      "y": 440,
+      "width": 104,
+      "height": 60,
+      "name": "Boton S1 1",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 26,
+      "y": 452,
+      "width": 92,
+      "name": "Texto boton S1 1",
+      "text": "I want to manage my users",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 3,
+      "x": 128,
+      "y": 440,
+      "width": 104,
+      "height": 60,
+      "name": "Boton S1 2",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 134,
+      "y": 452,
+      "width": 92,
+      "name": "Texto boton S1 2",
+      "text": "I want to check my profile",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 3,
+      "x": 236,
+      "y": 440,
+      "width": 104,
+      "height": 60,
+      "name": "Boton S1 3",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 242,
+      "y": 452,
+      "width": 92,
+      "name": "Texto boton S1 3",
+      "text": "Take me to dashboard",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 3,
+      "x": 140,
+      "y": 660,
+      "width": 40,
+      "height": 40,
+      "name": "Pie logo",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 3,
+      "x": 0,
+      "y": 0,
+      "name": "Pie logo X1",
+      "path": "M140 660 L180 700",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 3,
+      "x": 0,
+      "y": 0,
+      "name": "Pie logo X2",
+      "path": "M180 660 L140 700",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1,
+        "strokeCap": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 148,
+      "y": 674,
+      "width": 24,
+      "name": "Pie logo texto",
+      "text": "LOGO",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 186,
+      "y": 674,
+      "width": 100,
+      "name": "Pie licencia",
+      "text": "SportClub",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 3,
+      "x": 68,
+      "y": 736,
+      "width": 225,
+      "height": 40,
+      "name": "Caja S1-manage",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "x": 76,
+      "y": 749.5,
+      "width": 209,
+      "name": "Texto S1-manage",
+      "text": "Manage my users",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 20,
+      "y": 180,
+      "width": 320,
+      "name": "Titulo My Users",
+      "text": "My Users",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 20,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 20,
+      "y": 206,
+      "width": 180,
+      "name": "Titulo S2-search",
+      "text": "Introduce el nombre:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 20,
+      "y": 230,
+      "width": 180,
+      "height": 34,
+      "name": "Caja S2-search",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 28,
+      "y": 240,
+      "width": 164,
+      "name": "Texto S2-search",
+      "text": "Search by name/lastname",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 208,
+      "y": 206,
+      "width": 140,
+      "name": "Titulo fecha S2",
+      "text": "Introduce la fecha de alta:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 208,
+      "y": 230,
+      "width": 132,
+      "height": 34,
+      "name": "Caja S2-date",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 216,
+      "y": 240.5,
+      "width": 116,
+      "name": "Texto S2-date",
+      "text": "Select Date",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 20,
+      "y": 266,
+      "width": 180,
+      "name": "Titulo S2-role",
+      "text": "Selecciona el rol:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 20,
+      "y": 290,
+      "width": 180,
+      "height": 34,
+      "name": "Caja S2-role",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 28,
+      "y": 300,
+      "width": 164,
+      "name": "Texto S2-role",
+      "text": "Select Role",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 208,
+      "y": 290,
+      "width": 132,
+      "height": 34,
+      "name": "Caja S2-searchbtn",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 216,
+      "y": 300.5,
+      "width": 116,
+      "name": "Texto S2-searchbtn",
+      "text": "Search",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 20,
+      "y": 350,
+      "width": 300,
+      "height": 36,
+      "name": "Fila 1",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 26,
+      "y": 356,
+      "width": 24,
+      "height": 24,
+      "name": "Avatar 1",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 30,
+      "y": 362,
+      "width": 18,
+      "name": "Iniciales 1",
+      "text": "AL",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 354,
+      "width": 250,
+      "name": "Nombre 1",
+      "text": "Antonio Lobato",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 369,
+      "width": 250,
+      "name": "Datos 1",
+      "text": "Role: Staff · Join: 20/06/2026",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 20,
+      "y": 390,
+      "width": 300,
+      "height": 36,
+      "name": "Fila 2",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 26,
+      "y": 396,
+      "width": 24,
+      "height": 24,
+      "name": "Avatar 2",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 30,
+      "y": 402,
+      "width": 18,
+      "name": "Iniciales 2",
+      "text": "LF",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 394,
+      "width": 250,
+      "name": "Nombre 2",
+      "text": "Lolita Flores",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 409,
+      "width": 250,
+      "name": "Datos 2",
+      "text": "Role: Admin · Join: 20/07/2026",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 20,
+      "y": 430,
+      "width": 300,
+      "height": 36,
+      "name": "Fila 3",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 26,
+      "y": 436,
+      "width": 24,
+      "height": 24,
+      "name": "Avatar 3",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 30,
+      "y": 442,
+      "width": 18,
+      "name": "Iniciales 3",
+      "text": "JR",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 434,
+      "width": 250,
+      "name": "Nombre 3",
+      "text": "Javier Ruiz",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 449,
+      "width": 250,
+      "name": "Datos 3",
+      "text": "Role: Coach · Join: 11/07/2026",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 20,
+      "y": 470,
+      "width": 300,
+      "height": 36,
+      "name": "Fila 4",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 26,
+      "y": 476,
+      "width": 24,
+      "height": 24,
+      "name": "Avatar 4",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 30,
+      "y": 482,
+      "width": 18,
+      "name": "Iniciales 4",
+      "text": "PM",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 474,
+      "width": 250,
+      "name": "Nombre 4",
+      "text": "Pedro Molina",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 489,
+      "width": 250,
+      "name": "Datos 4",
+      "text": "Role: Player · Join: 20/10/2026",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 20,
+      "y": 510,
+      "width": 300,
+      "height": 36,
+      "name": "Fila 5",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 26,
+      "y": 516,
+      "width": 24,
+      "height": 24,
+      "name": "Avatar 5",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 30,
+      "y": 522,
+      "width": 18,
+      "name": "Iniciales 5",
+      "text": "MS",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 514,
+      "width": 250,
+      "name": "Nombre 5",
+      "text": "Maria Silva",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 58,
+      "y": 529,
+      "width": 250,
+      "name": "Datos 5",
+      "text": "Role: Staff · Join: 04/10/2026",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "ellipse",
+      "parent": 12,
+      "x": 20,
+      "y": 570,
+      "width": 20,
+      "height": 20,
+      "name": "Pagina 1",
+      "props": {
+        "fill": "#000000",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 26,
+      "y": 574,
+      "width": 10,
+      "name": "Numero 1",
+      "text": "1",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#FFFFFF",
+        "textAutoResize": "height",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "ellipse",
+      "parent": 12,
+      "x": 60,
+      "y": 570,
+      "width": 20,
+      "height": 20,
+      "name": "Pagina 2",
+      "props": {
+        "fill": "#E5E7EB",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 66,
+      "y": 574,
+      "width": 10,
+      "name": "Numero 2",
+      "text": "2",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "ellipse",
+      "parent": 12,
+      "x": 100,
+      "y": 570,
+      "width": 20,
+      "height": 20,
+      "name": "Pagina 3",
+      "props": {
+        "fill": "#E5E7EB",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 106,
+      "y": 574,
+      "width": 10,
+      "name": "Numero 3",
+      "text": "3",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "ellipse",
+      "parent": 12,
+      "x": 140,
+      "y": 570,
+      "width": 20,
+      "height": 20,
+      "name": "Pagina >",
+      "props": {
+        "fill": "#E5E7EB",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 146,
+      "y": 574,
+      "width": 10,
+      "name": "Numero >",
+      "text": ">",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 12,
+      "x": 68,
+      "y": 692,
+      "width": 225,
+      "height": 40,
+      "name": "Caja S2-add",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "x": 76,
+      "y": 705.5,
+      "width": 209,
+      "name": "Texto S2-add",
+      "text": "+ Add New User",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 30,
+      "y": 216,
+      "width": 300,
+      "name": "Titulo S3-0",
+      "text": "Introduce el nombre:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 29,
+      "x": 30,
+      "y": 240,
+      "width": 300,
+      "height": 34,
+      "name": "Caja S3-0",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 38,
+      "y": 250,
+      "width": 284,
+      "name": "Texto S3-0",
+      "text": "Antonio",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 30,
+      "y": 286,
+      "width": 300,
+      "name": "Titulo S3-1",
+      "text": "Introduce el apellido:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 29,
+      "x": 30,
+      "y": 310,
+      "width": 300,
+      "height": 34,
+      "name": "Caja S3-1",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 38,
+      "y": 320,
+      "width": 284,
+      "name": "Texto S3-1",
+      "text": "Lobato",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 30,
+      "y": 356,
+      "width": 300,
+      "name": "Titulo S3-2",
+      "text": "Introduce el correo:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 29,
+      "x": 30,
+      "y": 380,
+      "width": 300,
+      "height": 34,
+      "name": "Caja S3-2",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 38,
+      "y": 390,
+      "width": 284,
+      "name": "Texto S3-2",
+      "text": "antonio@club.com",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 30,
+      "y": 426,
+      "width": 300,
+      "name": "Titulo S3-3",
+      "text": "Introduce la fecha de alta:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 29,
+      "x": 30,
+      "y": 450,
+      "width": 300,
+      "height": 34,
+      "name": "Caja S3-3",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 38,
+      "y": 460,
+      "width": 284,
+      "name": "Texto S3-3",
+      "text": "20/06/2026",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 30,
+      "y": 496,
+      "width": 300,
+      "name": "Titulo S3-4",
+      "text": "Selecciona el rol:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 29,
+      "x": 30,
+      "y": 520,
+      "width": 300,
+      "height": 34,
+      "name": "Caja S3-4",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 38,
+      "y": 530,
+      "width": 284,
+      "name": "Texto S3-4",
+      "text": "Staff",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 29,
+      "x": 68,
+      "y": 692,
+      "width": 225,
+      "height": 40,
+      "name": "Caja S3-create",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "x": 76,
+      "y": 705.5,
+      "width": 209,
+      "name": "Texto S3-create",
+      "text": "Create",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 30,
+      "y": 176,
+      "width": 300,
+      "name": "Titulo E1-0",
+      "text": "Introduce el nombre:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 46,
+      "x": 30,
+      "y": 200,
+      "width": 300,
+      "height": 34,
+      "name": "Caja E1-0",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 38,
+      "y": 210,
+      "width": 284,
+      "name": "Texto E1-0",
+      "text": "Antonio",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 30,
+      "y": 262,
+      "width": 300,
+      "name": "Titulo E1-1",
+      "text": "Introduce el apellido:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 46,
+      "x": 30,
+      "y": 286,
+      "width": 300,
+      "height": 34,
+      "name": "Caja E1-1",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 38,
+      "y": 296,
+      "width": 284,
+      "name": "Texto E1-1",
+      "text": "Lobato",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 30,
+      "y": 348,
+      "width": 300,
+      "name": "Titulo E1-2",
+      "text": "Introduce el correo:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 46,
+      "x": 30,
+      "y": 372,
+      "width": 300,
+      "height": 34,
+      "name": "Caja E1-2",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 38,
+      "y": 382,
+      "width": 284,
+      "name": "Texto E1-2",
+      "text": "antonio@club.com",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 30,
+      "y": 434,
+      "width": 300,
+      "name": "Titulo E1-3",
+      "text": "Introduce la fecha de alta:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 46,
+      "x": 30,
+      "y": 458,
+      "width": 300,
+      "height": 34,
+      "name": "Caja E1-3",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 38,
+      "y": 468,
+      "width": 284,
+      "name": "Texto E1-3",
+      "text": "20/06/2026",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 30,
+      "y": 520,
+      "width": 300,
+      "name": "Titulo E1-4",
+      "text": "Selecciona el rol:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 46,
+      "x": 30,
+      "y": 544,
+      "width": 300,
+      "height": 34,
+      "name": "Caja E1-4",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 38,
+      "y": 554,
+      "width": 284,
+      "name": "Texto E1-4",
+      "text": "Staff",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 46,
+      "x": 68,
+      "y": 692,
+      "width": 225,
+      "height": 40,
+      "name": "Caja E1-create",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 46,
+      "x": 76,
+      "y": 705.5,
+      "width": 209,
+      "name": "Texto E1-create",
+      "text": "Create",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 20,
+      "y": 270,
+      "width": 320,
+      "name": "Dato Antonio Lobato",
+      "text": "Antonio Lobato",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 20,
+      "y": 310,
+      "width": 320,
+      "name": "Dato antonio@club.com",
+      "text": "antonio@club.com",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 20,
+      "y": 350,
+      "width": 320,
+      "name": "Dato Role: Staff",
+      "text": "Role: Staff",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 20,
+      "y": 390,
+      "width": 320,
+      "name": "Dato Join: 20/06/2026",
+      "text": "Join: 20/06/2026",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 63,
+      "x": 20,
+      "y": 460,
+      "width": 150,
+      "height": 40,
+      "name": "Caja S4-edit",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 28,
+      "y": 473.5,
+      "width": 134,
+      "name": "Texto S4-edit",
+      "text": "Edit",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 63,
+      "x": 190,
+      "y": 460,
+      "width": 150,
+      "height": 40,
+      "name": "Caja S4-delete",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 198,
+      "y": 473.5,
+      "width": 134,
+      "name": "Texto S4-delete",
+      "text": "Delete",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 63,
+      "x": 68,
+      "y": 692,
+      "width": 225,
+      "height": 40,
+      "name": "Caja S4-back",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 63,
+      "x": 76,
+      "y": 705.5,
+      "width": 209,
+      "name": "Texto S4-back",
+      "text": "Back",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 30,
+      "y": 251,
+      "width": 300,
+      "name": "Titulo S5-0",
+      "text": "Introduce el nombre:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 80,
+      "x": 30,
+      "y": 275,
+      "width": 300,
+      "height": 34,
+      "name": "Caja S5-0",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 38,
+      "y": 285,
+      "width": 284,
+      "name": "Texto S5-0",
+      "text": "Antonio",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 30,
+      "y": 321,
+      "width": 300,
+      "name": "Titulo S5-1",
+      "text": "Introduce el apellido:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 80,
+      "x": 30,
+      "y": 345,
+      "width": 300,
+      "height": 34,
+      "name": "Caja S5-1",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 38,
+      "y": 355,
+      "width": 284,
+      "name": "Texto S5-1",
+      "text": "Lobato",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 30,
+      "y": 391,
+      "width": 300,
+      "name": "Titulo S5-2",
+      "text": "Introduce el correo:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 80,
+      "x": 30,
+      "y": 415,
+      "width": 300,
+      "height": 34,
+      "name": "Caja S5-2",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 38,
+      "y": 425,
+      "width": 284,
+      "name": "Texto S5-2",
+      "text": "antonio@club.com",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 30,
+      "y": 461,
+      "width": 300,
+      "name": "Titulo S5-3",
+      "text": "Selecciona el rol:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 80,
+      "x": 30,
+      "y": 485,
+      "width": 300,
+      "height": 34,
+      "name": "Caja S5-3",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 38,
+      "y": 495,
+      "width": 284,
+      "name": "Texto S5-3",
+      "text": "Staff",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 80,
+      "x": 68,
+      "y": 692,
+      "width": 225,
+      "height": 40,
+      "name": "Caja S5-save",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 80,
+      "x": 76,
+      "y": 705.5,
+      "width": 209,
+      "name": "Texto S5-save",
+      "text": "Save changes",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 20,
+      "y": 263,
+      "width": 180,
+      "name": "Titulo S6-search",
+      "text": "Introduce el nombre:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 97,
+      "x": 20,
+      "y": 287,
+      "width": 180,
+      "height": 34,
+      "name": "Caja S6-search",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 28,
+      "y": 297,
+      "width": 164,
+      "name": "Texto S6-search",
+      "text": "zzz",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 208,
+      "y": 263,
+      "width": 140,
+      "name": "Titulo fecha S6",
+      "text": "Introduce la fecha de alta:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 9,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 97,
+      "x": 208,
+      "y": 287,
+      "width": 132,
+      "height": 34,
+      "name": "Caja S6-date",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 216,
+      "y": 297.5,
+      "width": 116,
+      "name": "Texto S6-date",
+      "text": "Select Date",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 20,
+      "y": 323,
+      "width": 180,
+      "name": "Titulo S6-role",
+      "text": "Selecciona el rol:",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 97,
+      "x": 20,
+      "y": 347,
+      "width": 180,
+      "height": 34,
+      "name": "Caja S6-role",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 28,
+      "y": 357,
+      "width": 164,
+      "name": "Texto S6-role",
+      "text": "Select Role",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 97,
+      "x": 208,
+      "y": 347,
+      "width": 132,
+      "height": 34,
+      "name": "Caja S6-searchbtn",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 216,
+      "y": 357.5,
+      "width": 116,
+      "name": "Texto S6-searchbtn",
+      "text": "Search",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 20,
+      "y": 407,
+      "width": 320,
+      "name": "Sin resultados",
+      "text": "0 resultados para «zzz»",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 97,
+      "x": 20,
+      "y": 467,
+      "width": 150,
+      "height": 40,
+      "name": "Caja S6-filters",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 28,
+      "y": 481,
+      "width": 134,
+      "name": "Texto S6-filters",
+      "text": "Delete search filters",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 97,
+      "x": 190,
+      "y": 467,
+      "width": 150,
+      "height": 40,
+      "name": "Caja S6-back",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 97,
+      "x": 198,
+      "y": 480.5,
+      "width": 134,
+      "name": "Texto S6-back",
+      "text": "Go back",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 114,
+      "x": 0,
+      "y": 390,
+      "width": 360,
+      "name": "Vacio",
+      "text": "No users still. Add a new one!",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 20,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "textAlign": "center",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 114,
+      "x": 68,
+      "y": 692,
+      "width": 225,
+      "height": 40,
+      "name": "Caja S7-add",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 114,
+      "x": 76,
+      "y": 705.5,
+      "width": 209,
+      "name": "Texto S7-add",
+      "text": "+ Add New User",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 131,
+      "x": 0,
+      "y": 390,
+      "width": 360,
+      "name": "Pregunta",
+      "text": "Delete this user?",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 20,
+        "fill": "#000000",
+        "textAutoResize": "height",
+        "textAlign": "center",
+        "fontWeight": 700
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 131,
+      "x": 68,
+      "y": 640,
+      "width": 225,
+      "height": 40,
+      "name": "Caja S8-cancel",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 131,
+      "x": 76,
+      "y": 653.5,
+      "width": 209,
+      "name": "Texto S8-cancel",
+      "text": "Cancel",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 131,
+      "x": 68,
+      "y": 692,
+      "width": 225,
+      "height": 40,
+      "name": "Caja S8-confirm",
+      "props": {
+        "fill": "none",
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 131,
+      "x": 76,
+      "y": 705.5,
+      "width": 209,
+      "name": "Texto S8-confirm",
+      "text": "Confirm",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 11,
+        "fill": "#000000",
+        "textAutoResize": "height"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S3-create->E1",
+      "path": "M1133 852 L1236 852 M1228 846 L1236 852 L1228 858",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S1-manage->S2",
+      "path": "M220.5 916 L408 916 L408 960 L460 960 L460 944 M454 954 L460 944 L466 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S2-row->S4",
+      "path": "M760 508 L808 508 L808 960 L1660 960 L1660 944 M1654 954 L1660 944 L1666 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S2-add->S3",
+      "path": "M620.5 872 L816 872 L816 960 L860 960 L860 944 M854 954 L860 944 L866 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S2-search->S6",
+      "path": "M460 387 L432 387 L432 960 L2460 960 L2460 944 M2454 954 L2460 944 L2466 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S6-filters->S2",
+      "path": "M2535 647 L2432 647 L2432 960 L500 960 L500 944 M494 954 L500 944 L506 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S6-back->S2",
+      "path": "M2705 647 L2808 647 L2808 960 L540 960 L540 944 M534 954 L540 944 L546 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S7-add->S3",
+      "path": "M3020.5 872 L2832 872 L2832 960 L900 960 L900 944 M894 954 L900 944 L906 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S3-create->S2",
+      "path": "M1020.5 872 L832 872 L832 960 L580 960 L580 944 M574 954 L580 944 L586 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S4-edit->S5",
+      "path": "M1735 640 L1632 640 L1632 960 L2060 960 L2060 944 M2054 954 L2060 944 L2066 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S4-back->S2",
+      "path": "M1820.5 872 L1624 872 L1624 960 L620 960 L620 944 M614 954 L620 944 L626 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S4-delete->S8",
+      "path": "M1905 640 L2008 640 L2008 960 L3260 960 L3260 944 M3254 954 L3260 944 L3266 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S8-confirm->S2",
+      "path": "M3420.5 872 L3232 872 L3232 960 L660 960 L660 944 M654 954 L660 944 L666 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 2,
+      "x": 0,
+      "y": 0,
+      "name": "Flecha S5-save->S4",
+      "path": "M2220.5 872 L2032 872 L2032 960 L1700 960 L1700 944 M1694 954 L1700 944 L1706 954",
+      "props": {
+        "fill": "none",
+        "strokes": [
+          {
+            "type": "solid",
+            "color": "#000000"
+          }
+        ],
+        "strokeWeight": 2,
+        "strokeCap": "round",
+        "strokeJoin": "round",
+        "cornerRadius": 0
+      }
+    }
+  }
+]

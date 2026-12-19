@@ -1,0 +1,16 @@
+npm notice run npx
+npm notice run 'design.md' lint DESIGN.md
+{
+  "findings": [
+    {
+      "severity": "info",
+      "message": "Design system defines 20 colors, 7 typography scales, 5 rounding levels, 5 spacing tokens, 9 components.",
+      "rule": "token-summary"
+    }
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 1
+  }
+}

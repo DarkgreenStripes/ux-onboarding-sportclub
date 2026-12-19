@@ -1,0 +1,4666 @@
+{
+  "info": {
+    "id": "ses_dab4ce71effefhTpv9LmIDWURB",
+    "projectID": "92afc7d51f024da8338b9fecab03e70df99b859f",
+    "cost": 0,
+    "tokens": {
+      "input": 158597,
+      "output": 11307,
+      "reasoning": 24150,
+      "cache": {
+        "read": 5991936,
+        "write": 0
+      }
+    },
+    "outcome": "succeeded",
+    "time": {
+      "created": 1796717353290,
+      "updated": 1796717885036,
+      "busy": 1796717353308,
+      "idle": 1796717885047
+    },
+    "title": "[redacted:session-title:ses_dab4ce71effefhTpv9LmIDWURB]",
+    "location": {
+      "directory": "/[redacted:session-directory:ses_dab4ce71effefhTpv9LmIDWURB]"
+    }
+  },
+  "messages": [
+    {
+      "id": "msg_254b31956001ZOulFaF20MgxdT",
+      "time": {
+        "created": 1796717353325
+      },
+      "text": "[redacted:text:msg_254b31956001ZOulFaF20MgxdT]",
+      "files": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_254b31975001Ji16h1GpAYat4V",
+      "time": {
+        "created": 1796717353337,
+        "firstToken": 1796717355794,
+        "streamed": 1796717356563,
+        "completed": 1796717356580
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_254b31975001Ji16h1GpAYat4V]"
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-85c8236bc70c2ad0",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b31975001Ji16h1GpAYat4V"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b31975001Ji16h1GpAYat4V]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b31975001Ji16h1GpAYat4V"
+            }
+          },
+          "time": {
+            "created": 1796717356152,
+            "ran": 1796717356561,
+            "completed": 1796717356577
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 7718,
+        "output": 111,
+        "reasoning": 0,
+        "cache": {
+          "read": 2560,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b32632001wvqV6gX8j9Gryu",
+      "time": {
+        "created": 1796717356599,
+        "firstToken": 1796717359666,
+        "streamed": 1796717360796,
+        "completed": 1796717360827
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b32632001wvqV6gX8j9Gryu]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b32632001wvqV6gX8j9Gryu"
+          },
+          "time": {
+            "created": 1796717359667,
+            "completed": 1796717360784
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a03f9d31210bbcfe",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b32632001wvqV6gX8j9Gryu"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b32632001wvqV6gX8j9Gryu]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b32632001wvqV6gX8j9Gryu"
+            }
+          },
+          "time": {
+            "created": 1796717360131,
+            "ran": 1796717360788,
+            "completed": 1796717360820
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a130cfbcae5d2a6d",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b32632001wvqV6gX8j9Gryu"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b32632001wvqV6gX8j9Gryu]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b32632001wvqV6gX8j9Gryu"
+            }
+          },
+          "time": {
+            "created": 1796717360290,
+            "ran": 1796717360791,
+            "completed": 1796717360807
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a6ccbfd6da80cb97",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b32632001wvqV6gX8j9Gryu"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b32632001wvqV6gX8j9Gryu]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b32632001wvqV6gX8j9Gryu"
+            }
+          },
+          "time": {
+            "created": 1796717360352,
+            "ran": 1796717360793,
+            "completed": 1796717360826
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 4096,
+        "output": 147,
+        "reasoning": 99,
+        "cache": {
+          "read": 10240,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b336c9001nrRYBM8wrHBinK",
+      "time": {
+        "created": 1796717360845,
+        "firstToken": 1796717366436,
+        "streamed": 1796717370020,
+        "completed": 1796717370825
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b336c9001nrRYBM8wrHBinK]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b336c9001nrRYBM8wrHBinK"
+          },
+          "time": {
+            "created": 1796717366437,
+            "completed": 1796717370000
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-babf0e32da013f14",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b336c9001nrRYBM8wrHBinK"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b336c9001nrRYBM8wrHBinK]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b336c9001nrRYBM8wrHBinK"
+            }
+          },
+          "time": {
+            "created": 1796717369099,
+            "ran": 1796717370002,
+            "completed": 1796717370038
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-93f21245a0ebae30",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b336c9001nrRYBM8wrHBinK"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b336c9001nrRYBM8wrHBinK]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b336c9001nrRYBM8wrHBinK"
+            }
+          },
+          "time": {
+            "created": 1796717369402,
+            "ran": 1796717370003,
+            "completed": 1796717370823
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b3a5bdd3e766cead",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b336c9001nrRYBM8wrHBinK"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b336c9001nrRYBM8wrHBinK]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b336c9001nrRYBM8wrHBinK"
+            }
+          },
+          "time": {
+            "created": 1796717369624,
+            "ran": 1796717370016,
+            "completed": 1796717370028
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 33975,
+        "output": 199,
+        "reasoning": 518,
+        "cache": {
+          "read": 13824,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b35dd800165SgkOGxEg7YAS",
+      "time": {
+        "created": 1796717370847,
+        "firstToken": 1796717373788,
+        "streamed": 1796717375450,
+        "completed": 1796717375463
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b35dd800165SgkOGxEg7YAS]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b35dd800165SgkOGxEg7YAS"
+          },
+          "time": {
+            "created": 1796717373788,
+            "completed": 1796717375447
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8481924bf2b29ff8",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b35dd800165SgkOGxEg7YAS"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b35dd800165SgkOGxEg7YAS]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b35dd800165SgkOGxEg7YAS"
+            }
+          },
+          "time": {
+            "created": 1796717375138,
+            "ran": 1796717375449,
+            "completed": 1796717375461
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2059,
+        "output": 57,
+        "reasoning": 194,
+        "cache": {
+          "read": 47616,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b36ff2001csXHI7XgVkePvO",
+      "time": {
+        "created": 1796717375481,
+        "firstToken": 1796717381260,
+        "streamed": 1796717392738,
+        "completed": 1796717393333
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b36ff2001csXHI7XgVkePvO]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b36ff2001csXHI7XgVkePvO"
+          },
+          "time": {
+            "created": 1796717381261,
+            "completed": 1796717392734
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-afd7882b9f0c7f08",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b36ff2001csXHI7XgVkePvO"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b36ff2001csXHI7XgVkePvO]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b36ff2001csXHI7XgVkePvO]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b36ff2001csXHI7XgVkePvO]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b36ff2001csXHI7XgVkePvO"
+            }
+          },
+          "time": {
+            "created": 1796717392317,
+            "ran": 1796717392737,
+            "completed": 1796717393331
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 7163,
+        "output": 53,
+        "reasoning": 2183,
+        "cache": {
+          "read": 49664,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b3b5c2001l5nimWRDOl03EI",
+      "time": {
+        "created": 1796717393352,
+        "firstToken": 1796717397365,
+        "streamed": 1796717411583,
+        "completed": 1796717411893
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b3b5c2001l5nimWRDOl03EI]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b3b5c2001l5nimWRDOl03EI"
+          },
+          "time": {
+            "created": 1796717397366,
+            "completed": 1796717411577
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-abe0a1ab3bacff97",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b3b5c2001l5nimWRDOl03EI"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b3b5c2001l5nimWRDOl03EI]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b3b5c2001l5nimWRDOl03EI"
+            }
+          },
+          "time": {
+            "created": 1796717410561,
+            "ran": 1796717411580,
+            "completed": 1796717411891
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 4138,
+        "output": 190,
+        "reasoning": 2345,
+        "cache": {
+          "read": 56320,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b3fe42001iNAT28QASf7AW4",
+      "time": {
+        "created": 1796717411911,
+        "firstToken": 1796717415630,
+        "streamed": 1796717415949,
+        "completed": 1796717415991
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8cc8bd909a58fb00",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b3fe42001iNAT28QASf7AW4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b3fe42001iNAT28QASf7AW4]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b3fe42001iNAT28QASf7AW4]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b3fe42001iNAT28QASf7AW4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b3fe42001iNAT28QASf7AW4"
+            }
+          },
+          "time": {
+            "created": 1796717415631,
+            "ran": 1796717415948,
+            "completed": 1796717415989
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2577,
+        "output": 20,
+        "reasoning": 0,
+        "cache": {
+          "read": 60416,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b40e41001lT2XmhKKWa0RiY",
+      "time": {
+        "created": 1796717416006,
+        "firstToken": 1796717419768,
+        "streamed": 1796717425179,
+        "completed": 1796717425194
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b40e41001lT2XmhKKWa0RiY]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b40e41001lT2XmhKKWa0RiY"
+          },
+          "time": {
+            "created": 1796717419768,
+            "completed": 1796717425174
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-83299481d2b3285a",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b40e41001lT2XmhKKWa0RiY"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b40e41001lT2XmhKKWa0RiY]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b40e41001lT2XmhKKWa0RiY"
+            }
+          },
+          "time": {
+            "created": 1796717424605,
+            "ran": 1796717425179,
+            "completed": 1796717425192
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 682,
+        "output": 157,
+        "reasoning": 871,
+        "cache": {
+          "read": 62976,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b43235001zkWN66mz6ngJf5",
+      "time": {
+        "created": 1796717425210,
+        "firstToken": 1796717428691,
+        "streamed": 1796717429704,
+        "completed": 1796717429723
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b43235001zkWN66mz6ngJf5]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b43235001zkWN66mz6ngJf5"
+          },
+          "time": {
+            "created": 1796717428692,
+            "completed": 1796717429701
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-84f4659c2f0baf6b",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b43235001zkWN66mz6ngJf5"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b43235001zkWN66mz6ngJf5]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b43235001zkWN66mz6ngJf5"
+            }
+          },
+          "time": {
+            "created": 1796717429287,
+            "ran": 1796717429703,
+            "completed": 1796717429722
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1845,
+        "output": 116,
+        "reasoning": 88,
+        "cache": {
+          "read": 63488,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b443e7001WTrWSFatp0LiHv",
+      "time": {
+        "created": 1796717429741,
+        "firstToken": 1796717432946,
+        "streamed": 1796717435551,
+        "completed": 1796717435871
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b443e7001WTrWSFatp0LiHv]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b443e7001WTrWSFatp0LiHv"
+          },
+          "time": {
+            "created": 1796717432946,
+            "completed": 1796717435548
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8ed0221f1cfbc3bc",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b443e7001WTrWSFatp0LiHv"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b443e7001WTrWSFatp0LiHv]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b443e7001WTrWSFatp0LiHv"
+            }
+          },
+          "time": {
+            "created": 1796717434584,
+            "ran": 1796717435550,
+            "completed": 1796717435867
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1025,
+        "output": 225,
+        "reasoning": 301,
+        "cache": {
+          "read": 65024,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b45beb001d0acr76xbEFMxj",
+      "time": {
+        "created": 1796717435887,
+        "firstToken": 1796717440060,
+        "streamed": 1796717441786,
+        "completed": 1796717441831
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b45beb001d0acr76xbEFMxj]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b45beb001d0acr76xbEFMxj"
+          },
+          "time": {
+            "created": 1796717440061,
+            "completed": 1796717441783
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8c6028d3702ff5ef",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b45beb001d0acr76xbEFMxj"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b45beb001d0acr76xbEFMxj]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b45beb001d0acr76xbEFMxj"
+            }
+          },
+          "time": {
+            "created": 1796717441239,
+            "ran": 1796717441785,
+            "completed": 1796717441830
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 979,
+        "output": 112,
+        "reasoning": 193,
+        "cache": {
+          "read": 66048,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b47334001K8eooNKtu42BV2",
+      "time": {
+        "created": 1796717441848,
+        "firstToken": 1796717447110,
+        "streamed": 1796717449871,
+        "completed": 1796717449916
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b47334001K8eooNKtu42BV2]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b47334001K8eooNKtu42BV2"
+          },
+          "time": {
+            "created": 1796717447110,
+            "completed": 1796717449869
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9c90740b6babf739",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b47334001K8eooNKtu42BV2"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b47334001K8eooNKtu42BV2]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b47334001K8eooNKtu42BV2"
+            }
+          },
+          "time": {
+            "created": 1796717448411,
+            "ran": 1796717449871,
+            "completed": 1796717449915
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 17639,
+        "output": 285,
+        "reasoning": 209,
+        "cache": {
+          "read": 66560,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b492c7001x5d7zFCiksxP8C",
+      "time": {
+        "created": 1796717449931,
+        "firstToken": 1796717453972,
+        "streamed": 1796717454896,
+        "completed": 1796717454920
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b492c7001x5d7zFCiksxP8C]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b492c7001x5d7zFCiksxP8C"
+          },
+          "time": {
+            "created": 1796717453973,
+            "completed": 1796717454891
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-81d7d59b9f69f16c",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b492c7001x5d7zFCiksxP8C"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b492c7001x5d7zFCiksxP8C]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b492c7001x5d7zFCiksxP8C"
+            }
+          },
+          "time": {
+            "created": 1796717454169,
+            "ran": 1796717454894,
+            "completed": 1796717454919
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1020,
+        "output": 133,
+        "reasoning": 30,
+        "cache": {
+          "read": 83968,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b4a653001L5bPI6KI7p8wd9",
+      "time": {
+        "created": 1796717454936,
+        "firstToken": 1796717458984,
+        "streamed": 1796717460629,
+        "completed": 1796717460665
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b4a653001L5bPI6KI7p8wd9]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b4a653001L5bPI6KI7p8wd9"
+          },
+          "time": {
+            "created": 1796717458985,
+            "completed": 1796717460627
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-bf444063ac46426e",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b4a653001L5bPI6KI7p8wd9"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b4a653001L5bPI6KI7p8wd9]"
+              },
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b4a653001L5bPI6KI7p8wd9]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b4a653001L5bPI6KI7p8wd9"
+            }
+          },
+          "time": {
+            "created": 1796717459587,
+            "ran": 1796717460628,
+            "completed": 1796717460663
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1031,
+        "output": 181,
+        "reasoning": 116,
+        "cache": {
+          "read": 84480,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b4bcc30010qqwkhMBqbZMeC",
+      "time": {
+        "created": 1796717460681,
+        "firstToken": 1796717465270,
+        "streamed": 1796717470054,
+        "completed": 1796717470102
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b4bcc30010qqwkhMBqbZMeC]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b4bcc30010qqwkhMBqbZMeC"
+          },
+          "time": {
+            "created": 1796717465272,
+            "completed": 1796717470051
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-bcbeb4b227e6726d",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b4bcc30010qqwkhMBqbZMeC"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b4bcc30010qqwkhMBqbZMeC]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b4bcc30010qqwkhMBqbZMeC"
+            }
+          },
+          "time": {
+            "created": 1796717468971,
+            "ran": 1796717470054,
+            "completed": 1796717470099
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 363,
+        "output": 220,
+        "reasoning": 614,
+        "cache": {
+          "read": 85504,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b4e19f001S14HVO7cBV24cg",
+      "time": {
+        "created": 1796717470118,
+        "firstToken": 1796717473430,
+        "streamed": 1796717480619,
+        "completed": 1796717480737
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b4e19f001S14HVO7cBV24cg]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b4e19f001S14HVO7cBV24cg"
+          },
+          "time": {
+            "created": 1796717473430,
+            "completed": 1796717480616
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b50f805823cdafa7",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b4e19f001S14HVO7cBV24cg"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b4e19f001S14HVO7cBV24cg]"
+              },
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b4e19f001S14HVO7cBV24cg]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b4e19f001S14HVO7cBV24cg"
+            }
+          },
+          "time": {
+            "created": 1796717480010,
+            "ran": 1796717480618,
+            "completed": 1796717480736
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2028,
+        "output": 155,
+        "reasoning": 1075,
+        "cache": {
+          "read": 85504,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b50b2d001c6fG3lPjI1uwyJ",
+      "time": {
+        "created": 1796717480754,
+        "firstToken": 1796717484696,
+        "streamed": 1796717485425,
+        "completed": 1796717485469
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b50b2d001c6fG3lPjI1uwyJ]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b50b2d001c6fG3lPjI1uwyJ"
+          },
+          "time": {
+            "created": 1796717484697,
+            "completed": 1796717485421
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b538127b8b50e847",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b50b2d001c6fG3lPjI1uwyJ"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b50b2d001c6fG3lPjI1uwyJ]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b50b2d001c6fG3lPjI1uwyJ"
+            }
+          },
+          "time": {
+            "created": 1796717484804,
+            "ran": 1796717485424,
+            "completed": 1796717485468
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1821,
+        "output": 149,
+        "reasoning": 13,
+        "cache": {
+          "read": 87040,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b51da8001Ngt8eBPazrmK5G",
+      "time": {
+        "created": 1796717485486,
+        "firstToken": 1796717490220,
+        "streamed": 1796717490896,
+        "completed": 1796717490953
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b51da8001Ngt8eBPazrmK5G]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b51da8001Ngt8eBPazrmK5G"
+          },
+          "time": {
+            "created": 1796717490221,
+            "completed": 1796717490893
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-987b8fe00472723e",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b51da8001Ngt8eBPazrmK5G"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b51da8001Ngt8eBPazrmK5G]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b51da8001Ngt8eBPazrmK5G"
+            }
+          },
+          "time": {
+            "created": 1796717490248,
+            "ran": 1796717490896,
+            "completed": 1796717490952
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 673,
+        "output": 119,
+        "reasoning": 22,
+        "cache": {
+          "read": 88576,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b533160013xgAwCyfLIF14r",
+      "time": {
+        "created": 1796717490973,
+        "firstToken": 1796717495133,
+        "streamed": 1796717497354,
+        "completed": 1796717497400
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b533160013xgAwCyfLIF14r]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b533160013xgAwCyfLIF14r"
+          },
+          "time": {
+            "created": 1796717495134,
+            "completed": 1796717497351
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9208702f0c78c301",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b533160013xgAwCyfLIF14r"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b533160013xgAwCyfLIF14r]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b533160013xgAwCyfLIF14r"
+            }
+          },
+          "time": {
+            "created": 1796717496007,
+            "ran": 1796717497353,
+            "completed": 1796717497398
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1088,
+        "output": 317,
+        "reasoning": 126,
+        "cache": {
+          "read": 89088,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b54c45001ALc5QgBvOPJa8Y",
+      "time": {
+        "created": 1796717497418,
+        "firstToken": 1796717502945,
+        "streamed": 1796717516345,
+        "completed": 1796717516388
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b54c45001ALc5QgBvOPJa8Y]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b54c45001ALc5QgBvOPJa8Y"
+          },
+          "time": {
+            "created": 1796717502946,
+            "completed": 1796717516338
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-bd858ec9d188c5ac",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b54c45001ALc5QgBvOPJa8Y"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b54c45001ALc5QgBvOPJa8Y]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b54c45001ALc5QgBvOPJa8Y"
+            }
+          },
+          "time": {
+            "created": 1796717515537,
+            "ran": 1796717516344,
+            "completed": 1796717516387
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1080,
+        "output": 234,
+        "reasoning": 2337,
+        "cache": {
+          "read": 90112,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b596730015AOb76ydvGjUUr",
+      "time": {
+        "created": 1796717516407,
+        "firstToken": 1796717520135,
+        "streamed": 1796717521147,
+        "completed": 1796717521187
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b596730015AOb76ydvGjUUr]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b596730015AOb76ydvGjUUr"
+          },
+          "time": {
+            "created": 1796717520136,
+            "completed": 1796717521144
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8c5a14d22ff9df4b",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b596730015AOb76ydvGjUUr"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b596730015AOb76ydvGjUUr]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b596730015AOb76ydvGjUUr"
+            }
+          },
+          "time": {
+            "created": 1796717520495,
+            "ran": 1796717521146,
+            "completed": 1796717521186
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2630,
+        "output": 166,
+        "reasoning": 44,
+        "cache": {
+          "read": 91136,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b5a930001NKNNoYM40ec9TJ",
+      "time": {
+        "created": 1796717521204,
+        "firstToken": 1796717527936,
+        "streamed": 1796717529787,
+        "completed": 1796717529837
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b5a930001NKNNoYM40ec9TJ]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b5a930001NKNNoYM40ec9TJ"
+          },
+          "time": {
+            "created": 1796717527938,
+            "completed": 1796717529782
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a318bc86d5ebf2bb",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b5a930001NKNNoYM40ec9TJ"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b5a930001NKNNoYM40ec9TJ]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b5a930001NKNNoYM40ec9TJ"
+            }
+          },
+          "time": {
+            "created": 1796717528428,
+            "ran": 1796717529785,
+            "completed": 1796717529834
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 717,
+        "output": 341,
+        "reasoning": 54,
+        "cache": {
+          "read": 93696,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b5cafa001qoJOAXNimeGlzz",
+      "time": {
+        "created": 1796717529857,
+        "firstToken": 1796717533839,
+        "streamed": 1796717552674,
+        "completed": 1796717553014
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b5cafa001qoJOAXNimeGlzz]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b5cafa001qoJOAXNimeGlzz"
+          },
+          "time": {
+            "created": 1796717533840,
+            "completed": 1796717552670
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_254b5cafa001qoJOAXNimeGlzz]"
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-ae47147f823a59b8",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b5cafa001qoJOAXNimeGlzz"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b5cafa001qoJOAXNimeGlzz]"
+              },
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b5cafa001qoJOAXNimeGlzz]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b5cafa001qoJOAXNimeGlzz"
+            }
+          },
+          "time": {
+            "created": 1796717552191,
+            "ran": 1796717552673,
+            "completed": 1796717553013
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2774,
+        "output": 199,
+        "reasoning": 3050,
+        "cache": {
+          "read": 94208,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b62581001F2B6U6URw7D97j",
+      "time": {
+        "created": 1796717553030,
+        "firstToken": 1796717557412,
+        "streamed": 1796717558830,
+        "completed": 1796717559168
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b62581001F2B6U6URw7D97j]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b62581001F2B6U6URw7D97j"
+          },
+          "time": {
+            "created": 1796717557412,
+            "completed": 1796717558825
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b2dd4b800a0cc87d",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b62581001F2B6U6URw7D97j"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b62581001F2B6U6URw7D97j]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b62581001F2B6U6URw7D97j"
+            }
+          },
+          "time": {
+            "created": 1796717558316,
+            "ran": 1796717558828,
+            "completed": 1796717559166
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 3524,
+        "output": 110,
+        "reasoning": 148,
+        "cache": {
+          "read": 96768,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b63d8d001GqA6pqtkSb0bf2",
+      "time": {
+        "created": 1796717559186,
+        "firstToken": 1796717562823,
+        "streamed": 1796717564256,
+        "completed": 1796717565403
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b63d8d001GqA6pqtkSb0bf2]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b63d8d001GqA6pqtkSb0bf2"
+          },
+          "time": {
+            "created": 1796717562825,
+            "completed": 1796717564249
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-87f83c7cab87d9f3",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b63d8d001GqA6pqtkSb0bf2"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b63d8d001GqA6pqtkSb0bf2]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b63d8d001GqA6pqtkSb0bf2]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b63d8d001GqA6pqtkSb0bf2]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b63d8d001GqA6pqtkSb0bf2"
+            }
+          },
+          "time": {
+            "created": 1796717563839,
+            "ran": 1796717564251,
+            "completed": 1796717565043
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-81b4d2b971076d82",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b63d8d001GqA6pqtkSb0bf2"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b63d8d001GqA6pqtkSb0bf2]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b63d8d001GqA6pqtkSb0bf2]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b63d8d001GqA6pqtkSb0bf2]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b63d8d001GqA6pqtkSb0bf2"
+            }
+          },
+          "time": {
+            "created": 1796717563903,
+            "ran": 1796717564252,
+            "completed": 1796717564681
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b8f63d2bd6d211ee",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b63d8d001GqA6pqtkSb0bf2"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b63d8d001GqA6pqtkSb0bf2]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b63d8d001GqA6pqtkSb0bf2]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b63d8d001GqA6pqtkSb0bf2]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b63d8d001GqA6pqtkSb0bf2"
+            }
+          },
+          "time": {
+            "created": 1796717564073,
+            "ran": 1796717564253,
+            "completed": 1796717565400
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 784,
+        "output": 149,
+        "reasoning": 197,
+        "cache": {
+          "read": 99840,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b655e7001ukXgf49HwJPnFo",
+      "time": {
+        "created": 1796717565422,
+        "firstToken": 1796717570293,
+        "streamed": 1796717575271,
+        "completed": 1796717575322
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b655e7001ukXgf49HwJPnFo]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b655e7001ukXgf49HwJPnFo"
+          },
+          "time": {
+            "created": 1796717570294,
+            "completed": 1796717575268
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-944ecedcc00bde50",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b655e7001ukXgf49HwJPnFo"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b655e7001ukXgf49HwJPnFo]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b655e7001ukXgf49HwJPnFo"
+            }
+          },
+          "time": {
+            "created": 1796717574598,
+            "ran": 1796717575270,
+            "completed": 1796717575321
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 6231,
+        "output": 172,
+        "reasoning": 678,
+        "cache": {
+          "read": 100352,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b67ca9001p4UIF71q3Ckvs2",
+      "time": {
+        "created": 1796717575342,
+        "firstToken": 1796717580021,
+        "streamed": 1796717586044,
+        "completed": 1796717586091
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b67ca9001p4UIF71q3Ckvs2]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b67ca9001p4UIF71q3Ckvs2"
+          },
+          "time": {
+            "created": 1796717580022,
+            "completed": 1796717586041
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-959966795150d189",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b67ca9001p4UIF71q3Ckvs2"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b67ca9001p4UIF71q3Ckvs2]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b67ca9001p4UIF71q3Ckvs2"
+            }
+          },
+          "time": {
+            "created": 1796717585663,
+            "ran": 1796717586044,
+            "completed": 1796717586089
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2579,
+        "output": 129,
+        "reasoning": 941,
+        "cache": {
+          "read": 106496,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b6a6b700169qrdxDacNq24K",
+      "time": {
+        "created": 1796717586110,
+        "firstToken": 1796717591183,
+        "streamed": 1796717592726,
+        "completed": 1796717592772
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b6a6b700169qrdxDacNq24K]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b6a6b700169qrdxDacNq24K"
+          },
+          "time": {
+            "created": 1796717591184,
+            "completed": 1796717592723
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9f2477ed60eeb754",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b6a6b700169qrdxDacNq24K"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b6a6b700169qrdxDacNq24K]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b6a6b700169qrdxDacNq24K"
+            }
+          },
+          "time": {
+            "created": 1796717591819,
+            "ran": 1796717592725,
+            "completed": 1796717592771
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1674,
+        "output": 186,
+        "reasoning": 111,
+        "cache": {
+          "read": 109056,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b6c0d1001FPSxptWPK5RLvZ",
+      "time": {
+        "created": 1796717592790,
+        "firstToken": 1796717596827,
+        "streamed": 1796717603082,
+        "completed": 1796717603088
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b6c0d1001FPSxptWPK5RLvZ]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b6c0d1001FPSxptWPK5RLvZ"
+          },
+          "time": {
+            "created": 1796717596828,
+            "completed": 1796717603078
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b8118de1d74fe017",
+          "name": "write",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b6c0d1001FPSxptWPK5RLvZ"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b6c0d1001FPSxptWPK5RLvZ]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b6c0d1001FPSxptWPK5RLvZ"
+            }
+          },
+          "time": {
+            "created": 1796717599321,
+            "ran": 1796717603081,
+            "completed": 1796717603086
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 850,
+        "output": 939,
+        "reasoning": 396,
+        "cache": {
+          "read": 110592,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b6e91d001puo2eVcLENkTjk",
+      "time": {
+        "created": 1796717603107,
+        "firstToken": 1796717607061,
+        "streamed": 1796717608309,
+        "completed": 1796717608314
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8c2dd97ce5570921",
+          "name": "write",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b6e91d001puo2eVcLENkTjk"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b6e91d001puo2eVcLENkTjk]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b6e91d001puo2eVcLENkTjk"
+            }
+          },
+          "time": {
+            "created": 1796717607062,
+            "ran": 1796717608309,
+            "completed": 1796717608313
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1684,
+        "output": 382,
+        "reasoning": 0,
+        "cache": {
+          "read": 111104,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b6fd87001fDj2YoM6fRaXkB",
+      "time": {
+        "created": 1796717608333,
+        "firstToken": 1796717612444,
+        "streamed": 1796717612805,
+        "completed": 1796717615748
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-be8f438cde6daca5",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b6fd87001fDj2YoM6fRaXkB"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b6fd87001fDj2YoM6fRaXkB]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b6fd87001fDj2YoM6fRaXkB"
+            }
+          },
+          "time": {
+            "created": 1796717612444,
+            "ran": 1796717612802,
+            "completed": 1796717615747
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 565,
+        "output": 69,
+        "reasoning": 0,
+        "cache": {
+          "read": 112640,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b71a90001Eqer7Y0fgRNAMh",
+      "time": {
+        "created": 1796717615766,
+        "firstToken": 1796717620180,
+        "streamed": 1796717621933,
+        "completed": 1796717623588
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b71a90001Eqer7Y0fgRNAMh]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b71a90001Eqer7Y0fgRNAMh"
+          },
+          "time": {
+            "created": 1796717620181,
+            "completed": 1796717621930
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a3c23401f43984ba",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b71a90001Eqer7Y0fgRNAMh"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b71a90001Eqer7Y0fgRNAMh]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b71a90001Eqer7Y0fgRNAMh"
+            }
+          },
+          "time": {
+            "created": 1796717620653,
+            "ran": 1796717621932,
+            "completed": 1796717623587
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 211,
+        "output": 317,
+        "reasoning": 68,
+        "cache": {
+          "read": 113152,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b73930001xWtwRody70kRKD",
+      "time": {
+        "created": 1796717623606,
+        "firstToken": 1796717628308,
+        "streamed": 1796717630356,
+        "completed": 1796717631770
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b73930001xWtwRody70kRKD]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b73930001xWtwRody70kRKD"
+          },
+          "time": {
+            "created": 1796717628308,
+            "completed": 1796717630348
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-803f619f82653e7b",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b73930001xWtwRody70kRKD"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b73930001xWtwRody70kRKD]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b73930001xWtwRody70kRKD]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b73930001xWtwRody70kRKD]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b73930001xWtwRody70kRKD"
+            }
+          },
+          "time": {
+            "created": 1796717629730,
+            "ran": 1796717630350,
+            "completed": 1796717631768
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-aeff1237b0748261",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b73930001xWtwRody70kRKD"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b73930001xWtwRody70kRKD]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b73930001xWtwRody70kRKD]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b73930001xWtwRody70kRKD]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b73930001xWtwRody70kRKD"
+            }
+          },
+          "time": {
+            "created": 1796717629912,
+            "ran": 1796717630352,
+            "completed": 1796717630882
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-94ce2cf3a9548f65",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b73930001xWtwRody70kRKD"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b73930001xWtwRody70kRKD]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b73930001xWtwRody70kRKD]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b73930001xWtwRody70kRKD]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b73930001xWtwRody70kRKD"
+            }
+          },
+          "time": {
+            "created": 1796717629991,
+            "ran": 1796717630354,
+            "completed": 1796717631330
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 989,
+        "output": 151,
+        "reasoning": 225,
+        "cache": {
+          "read": 113152,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b75925001XiuuBKzYI6G1Na",
+      "time": {
+        "created": 1796717631787,
+        "firstToken": 1796717637576,
+        "streamed": 1796717640066,
+        "completed": 1796717640071
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b75925001XiuuBKzYI6G1Na]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b75925001XiuuBKzYI6G1Na"
+          },
+          "time": {
+            "created": 1796717637576,
+            "completed": 1796717640063
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b350a0ac8526e139",
+          "name": "edit",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b75925001XiuuBKzYI6G1Na"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b75925001XiuuBKzYI6G1Na]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b75925001XiuuBKzYI6G1Na"
+            }
+          },
+          "time": {
+            "created": 1796717638499,
+            "ran": 1796717640065,
+            "completed": 1796717640070
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 5043,
+        "output": 468,
+        "reasoning": 139,
+        "cache": {
+          "read": 113664,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b779910015s0EAGDM60AAVr",
+      "time": {
+        "created": 1796717640087,
+        "firstToken": 1796717657548,
+        "streamed": 1796717658333,
+        "completed": 1796717662125
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-83ab36a62df2f549",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b779910015s0EAGDM60AAVr"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b779910015s0EAGDM60AAVr]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b779910015s0EAGDM60AAVr"
+            }
+          },
+          "time": {
+            "created": 1796717657549,
+            "ran": 1796717658332,
+            "completed": 1796717662124
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1069,
+        "output": 175,
+        "reasoning": 0,
+        "cache": {
+          "read": 118272,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b7cfbb001H4iVNt1VstCls1",
+      "time": {
+        "created": 1796717662147,
+        "firstToken": 1796717679043,
+        "streamed": 1796717679500,
+        "completed": 1796717680015
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-bd3450b4e08b14c3",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b7cfbb001H4iVNt1VstCls1"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b7cfbb001H4iVNt1VstCls1]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b7cfbb001H4iVNt1VstCls1]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b7cfbb001H4iVNt1VstCls1]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b7cfbb001H4iVNt1VstCls1"
+            }
+          },
+          "time": {
+            "created": 1796717679044,
+            "ran": 1796717679499,
+            "completed": 1796717680004
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 399,
+        "output": 53,
+        "reasoning": 0,
+        "cache": {
+          "read": 119296,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b8159b001u4rnqVwTEuqh2e",
+      "time": {
+        "created": 1796717680034,
+        "firstToken": 1796717685091,
+        "streamed": 1796717685886,
+        "completed": 1796717685904
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b8159b001u4rnqVwTEuqh2e]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b8159b001u4rnqVwTEuqh2e"
+          },
+          "time": {
+            "created": 1796717685092,
+            "completed": 1796717685880
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b0a7baf48a0addde",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b8159b001u4rnqVwTEuqh2e"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b8159b001u4rnqVwTEuqh2e]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b8159b001u4rnqVwTEuqh2e]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b8159b001u4rnqVwTEuqh2e]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b8159b001u4rnqVwTEuqh2e"
+            }
+          },
+          "time": {
+            "created": 1796717685428,
+            "ran": 1796717685881,
+            "completed": 1796717685897
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a21d0780d6a01a70",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b8159b001u4rnqVwTEuqh2e"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b8159b001u4rnqVwTEuqh2e]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b8159b001u4rnqVwTEuqh2e]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b8159b001u4rnqVwTEuqh2e]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b8159b001u4rnqVwTEuqh2e"
+            }
+          },
+          "time": {
+            "created": 1796717685529,
+            "ran": 1796717685882,
+            "completed": 1796717685903
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-af63e006373cebc3",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b8159b001u4rnqVwTEuqh2e"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b8159b001u4rnqVwTEuqh2e]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b8159b001u4rnqVwTEuqh2e]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b8159b001u4rnqVwTEuqh2e]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b8159b001u4rnqVwTEuqh2e"
+            }
+          },
+          "time": {
+            "created": 1796717685696,
+            "ran": 1796717685883,
+            "completed": 1796717685893
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1858,
+        "output": 148,
+        "reasoning": 46,
+        "cache": {
+          "read": 119296,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b82c9b0017zcNCpNVOcybNM",
+      "time": {
+        "created": 1796717685921,
+        "firstToken": 1796717691950,
+        "streamed": 1796717696781,
+        "completed": 1796717696933
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b82c9b0017zcNCpNVOcybNM]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b82c9b0017zcNCpNVOcybNM"
+          },
+          "time": {
+            "created": 1796717691951,
+            "completed": 1796717696779
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9657b072be6eef8d",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b82c9b0017zcNCpNVOcybNM"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b82c9b0017zcNCpNVOcybNM]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b82c9b0017zcNCpNVOcybNM"
+            }
+          },
+          "time": {
+            "created": 1796717696244,
+            "ran": 1796717696781,
+            "completed": 1796717696932
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1449,
+        "output": 132,
+        "reasoning": 673,
+        "cache": {
+          "read": 120832,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b857b0001Lox2Zbj7w3lsuv",
+      "time": {
+        "created": 1796717696950,
+        "firstToken": 1796717703421,
+        "streamed": 1796717703469,
+        "completed": 1796717703509
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b7b4760226213c21",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b857b0001Lox2Zbj7w3lsuv"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b857b0001Lox2Zbj7w3lsuv]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b857b0001Lox2Zbj7w3lsuv]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b857b0001Lox2Zbj7w3lsuv]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b857b0001Lox2Zbj7w3lsuv"
+            }
+          },
+          "time": {
+            "created": 1796717703421,
+            "ran": 1796717703468,
+            "completed": 1796717703507
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1241,
+        "output": 20,
+        "reasoning": 0,
+        "cache": {
+          "read": 121856,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b87163001is4IG3tem9v7em",
+      "time": {
+        "created": 1796717703530,
+        "firstToken": 1796717708951,
+        "streamed": 1796717712376,
+        "completed": 1796717712393
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b87163001is4IG3tem9v7em]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b87163001is4IG3tem9v7em"
+          },
+          "time": {
+            "created": 1796717708952,
+            "completed": 1796717712370
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b940c73449966581",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b87163001is4IG3tem9v7em"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b87163001is4IG3tem9v7em]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b87163001is4IG3tem9v7em]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b87163001is4IG3tem9v7em]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b87163001is4IG3tem9v7em"
+            }
+          },
+          "time": {
+            "created": 1796717712022,
+            "ran": 1796717712372,
+            "completed": 1796717712384
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9b35e7dad635b7f0",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b87163001is4IG3tem9v7em"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b87163001is4IG3tem9v7em]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b87163001is4IG3tem9v7em]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b87163001is4IG3tem9v7em]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b87163001is4IG3tem9v7em"
+            }
+          },
+          "time": {
+            "created": 1796717712032,
+            "ran": 1796717712373,
+            "completed": 1796717712392
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-90625acb69ea8f94",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b87163001is4IG3tem9v7em"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b87163001is4IG3tem9v7em]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b87163001is4IG3tem9v7em]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b87163001is4IG3tem9v7em]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b87163001is4IG3tem9v7em"
+            }
+          },
+          "time": {
+            "created": 1796717712368,
+            "ran": 1796717712374,
+            "completed": 1796717712388
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 747,
+        "output": 148,
+        "reasoning": 479,
+        "cache": {
+          "read": 122880,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b89415001Ye8RQTYvA5DLSE",
+      "time": {
+        "created": 1796717712412,
+        "firstToken": 1796717719192,
+        "streamed": 1796717720231,
+        "completed": 1796717720247
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b89415001Ye8RQTYvA5DLSE]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b89415001Ye8RQTYvA5DLSE"
+          },
+          "time": {
+            "created": 1796717719192,
+            "completed": 1796717720225
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9137f9af124096e8",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b89415001Ye8RQTYvA5DLSE"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b89415001Ye8RQTYvA5DLSE]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b89415001Ye8RQTYvA5DLSE]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b89415001Ye8RQTYvA5DLSE]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b89415001Ye8RQTYvA5DLSE"
+            }
+          },
+          "time": {
+            "created": 1796717719684,
+            "ran": 1796717720227,
+            "completed": 1796717720246
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b58da0ce2bf19ca7",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b89415001Ye8RQTYvA5DLSE"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b89415001Ye8RQTYvA5DLSE]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b89415001Ye8RQTYvA5DLSE]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b89415001Ye8RQTYvA5DLSE]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b89415001Ye8RQTYvA5DLSE"
+            }
+          },
+          "time": {
+            "created": 1796717719685,
+            "ran": 1796717720228,
+            "completed": 1796717720241
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a9c3c70c83e976ef",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b89415001Ye8RQTYvA5DLSE"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b89415001Ye8RQTYvA5DLSE]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b89415001Ye8RQTYvA5DLSE]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b89415001Ye8RQTYvA5DLSE]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b89415001Ye8RQTYvA5DLSE"
+            }
+          },
+          "time": {
+            "created": 1796717719784,
+            "ran": 1796717720229,
+            "completed": 1796717720237
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1794,
+        "output": 148,
+        "reasoning": 50,
+        "cache": {
+          "read": 123392,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b8b2ce001tL2g0v6Pn0YqJm",
+      "time": {
+        "created": 1796717720279,
+        "firstToken": 1796717725128,
+        "streamed": 1796717731297,
+        "completed": 1796717731336
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b8b2ce001tL2g0v6Pn0YqJm]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b8b2ce001tL2g0v6Pn0YqJm"
+          },
+          "time": {
+            "created": 1796717725129,
+            "completed": 1796717731294
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9591e35957fb1d34",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b8b2ce001tL2g0v6Pn0YqJm"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b8b2ce001tL2g0v6Pn0YqJm]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b8b2ce001tL2g0v6Pn0YqJm"
+            }
+          },
+          "time": {
+            "created": 1796717730473,
+            "ran": 1796717731296,
+            "completed": 1796717731335
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1390,
+        "output": 184,
+        "reasoning": 851,
+        "cache": {
+          "read": 124928,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b8de13001spA28Ky5aQX7GS",
+      "time": {
+        "created": 1796717731354,
+        "firstToken": 1796717736798,
+        "streamed": 1796717739769,
+        "completed": 1796717739809
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b8de13001spA28Ky5aQX7GS]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b8de13001spA28Ky5aQX7GS"
+          },
+          "time": {
+            "created": 1796717736799,
+            "completed": 1796717739767
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b7c60ade3c0ea19b",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b8de13001spA28Ky5aQX7GS"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b8de13001spA28Ky5aQX7GS]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b8de13001spA28Ky5aQX7GS"
+            }
+          },
+          "time": {
+            "created": 1796717739336,
+            "ran": 1796717739768,
+            "completed": 1796717739808
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1675,
+        "output": 117,
+        "reasoning": 409,
+        "cache": {
+          "read": 125952,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b8ff2d001MPIc1TrRxXPK9j",
+      "time": {
+        "created": 1796717739828,
+        "firstToken": 1796717745400,
+        "streamed": 1796717750213,
+        "completed": 1796717750218
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b8ff2d001MPIc1TrRxXPK9j]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b8ff2d001MPIc1TrRxXPK9j"
+          },
+          "time": {
+            "created": 1796717745401,
+            "completed": 1796717750211
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-bc6de818b912c29f",
+          "name": "edit",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b8ff2d001MPIc1TrRxXPK9j"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b8ff2d001MPIc1TrRxXPK9j]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b8ff2d001MPIc1TrRxXPK9j"
+            }
+          },
+          "time": {
+            "created": 1796717749223,
+            "ran": 1796717750213,
+            "completed": 1796717750217
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1056,
+        "output": 239,
+        "reasoning": 643,
+        "cache": {
+          "read": 127488,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b927d7001aejqiFweppOLH6",
+      "time": {
+        "created": 1796717750238,
+        "firstToken": 1796717755845,
+        "streamed": 1796717756059,
+        "completed": 1796717756064
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-90063bb8f07abf52",
+          "name": "edit",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b927d7001aejqiFweppOLH6"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b927d7001aejqiFweppOLH6]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b927d7001aejqiFweppOLH6"
+            }
+          },
+          "time": {
+            "created": 1796717755845,
+            "ran": 1796717756059,
+            "completed": 1796717756063
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 942,
+        "output": 107,
+        "reasoning": 0,
+        "cache": {
+          "read": 128512,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b93eae00189HEgGRzdoTdCa",
+      "time": {
+        "created": 1796717756085,
+        "firstToken": 1796717760884,
+        "streamed": 1796717761451,
+        "completed": 1796717765183
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b08391bfc5c84e70",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b93eae00189HEgGRzdoTdCa"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b93eae00189HEgGRzdoTdCa]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b93eae00189HEgGRzdoTdCa"
+            }
+          },
+          "time": {
+            "created": 1796717760885,
+            "ran": 1796717761451,
+            "completed": 1796717765181
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 572,
+        "output": 186,
+        "reasoning": 0,
+        "cache": {
+          "read": 129024,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b96250001xA6kPxLg7GtT5G",
+      "time": {
+        "created": 1796717765207,
+        "firstToken": 1796717771781,
+        "streamed": 1796717772862,
+        "completed": 1796717773355
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b96250001xA6kPxLg7GtT5G]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b96250001xA6kPxLg7GtT5G"
+          },
+          "time": {
+            "created": 1796717771782,
+            "completed": 1796717772851
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-963a67b626729975",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b96250001xA6kPxLg7GtT5G"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b96250001xA6kPxLg7GtT5G]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b96250001xA6kPxLg7GtT5G]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b96250001xA6kPxLg7GtT5G]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b96250001xA6kPxLg7GtT5G"
+            }
+          },
+          "time": {
+            "created": 1796717772163,
+            "ran": 1796717772857,
+            "completed": 1796717772891
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9ba63988ac0d4ac6",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b96250001xA6kPxLg7GtT5G"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b96250001xA6kPxLg7GtT5G]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b96250001xA6kPxLg7GtT5G]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b96250001xA6kPxLg7GtT5G]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b96250001xA6kPxLg7GtT5G"
+            }
+          },
+          "time": {
+            "created": 1796717772413,
+            "ran": 1796717772859,
+            "completed": 1796717772897
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-929ea447c6e297be",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b96250001xA6kPxLg7GtT5G"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b96250001xA6kPxLg7GtT5G]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b96250001xA6kPxLg7GtT5G]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b96250001xA6kPxLg7GtT5G]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b96250001xA6kPxLg7GtT5G"
+            }
+          },
+          "time": {
+            "created": 1796717772423,
+            "ran": 1796717772860,
+            "completed": 1796717773353
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 461,
+        "output": 149,
+        "reasoning": 43,
+        "cache": {
+          "read": 129536,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b98239001z4mcNLamo9QS26",
+      "time": {
+        "created": 1796717773377,
+        "firstToken": 1796717779599,
+        "streamed": 1796717781978,
+        "completed": 1796717782020
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b98239001z4mcNLamo9QS26]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b98239001z4mcNLamo9QS26"
+          },
+          "time": {
+            "created": 1796717779600,
+            "completed": 1796717781975
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a0c6410050103edc",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b98239001z4mcNLamo9QS26"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b98239001z4mcNLamo9QS26]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b98239001z4mcNLamo9QS26"
+            }
+          },
+          "time": {
+            "created": 1796717781190,
+            "ran": 1796717781977,
+            "completed": 1796717782019
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2673,
+        "output": 173,
+        "reasoning": 257,
+        "cache": {
+          "read": 129536,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b9a411001RMzhdJC5Uf6XB8",
+      "time": {
+        "created": 1796717782041,
+        "firstToken": 1796717788214,
+        "streamed": 1796717789001,
+        "completed": 1796717789006
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b9a411001RMzhdJC5Uf6XB8]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b9a411001RMzhdJC5Uf6XB8"
+          },
+          "time": {
+            "created": 1796717788215,
+            "completed": 1796717788994
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-bdf4c472caff2dfd",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b9a411001RMzhdJC5Uf6XB8"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b9a411001RMzhdJC5Uf6XB8]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b9a411001RMzhdJC5Uf6XB8"
+            }
+          },
+          "time": {
+            "created": 1796717788633,
+            "ran": 1796717789000,
+            "completed": 1796717789005
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 730,
+        "output": 56,
+        "reasoning": 52,
+        "cache": {
+          "read": 132096,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b9bf5d001OLO3v8lnueLdLm",
+      "time": {
+        "created": 1796717789028,
+        "firstToken": 1796717794149,
+        "streamed": 1796717795486,
+        "completed": 1796717795491
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b9bf5d001OLO3v8lnueLdLm]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b9bf5d001OLO3v8lnueLdLm"
+          },
+          "time": {
+            "created": 1796717794153,
+            "completed": 1796717795483
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-aa38d831b9706746",
+          "name": "edit",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b9bf5d001OLO3v8lnueLdLm"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b9bf5d001OLO3v8lnueLdLm]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b9bf5d001OLO3v8lnueLdLm"
+            }
+          },
+          "time": {
+            "created": 1796717794990,
+            "ran": 1796717795485,
+            "completed": 1796717795489
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1619,
+        "output": 110,
+        "reasoning": 140,
+        "cache": {
+          "read": 132608,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b9d8af001a4QkfXVhJPIP1w",
+      "time": {
+        "created": 1796717795511,
+        "firstToken": 1796717800918,
+        "streamed": 1796717801629,
+        "completed": 1796717804385
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254b9d8af001a4QkfXVhJPIP1w]",
+          "native": {
+            "redacted": "reasoning-native:msg_254b9d8af001a4QkfXVhJPIP1w"
+          },
+          "time": {
+            "created": 1796717800919,
+            "completed": 1796717801627
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-abf328c22d4283fd",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b9d8af001a4QkfXVhJPIP1w"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b9d8af001a4QkfXVhJPIP1w]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b9d8af001a4QkfXVhJPIP1w"
+            }
+          },
+          "time": {
+            "created": 1796717801062,
+            "ran": 1796717801628,
+            "completed": 1796717804384
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 368,
+        "output": 171,
+        "reasoning": 25,
+        "cache": {
+          "read": 134144,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254b9fb6f001Wnsb5n9LtCU1hy",
+      "time": {
+        "created": 1796717804407,
+        "firstToken": 1796717810941,
+        "streamed": 1796717811552,
+        "completed": 1796717812075
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-92fb58296a5c325f",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b9fb6f001Wnsb5n9LtCU1hy"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b9fb6f001Wnsb5n9LtCU1hy]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b9fb6f001Wnsb5n9LtCU1hy]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b9fb6f001Wnsb5n9LtCU1hy]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b9fb6f001Wnsb5n9LtCU1hy"
+            }
+          },
+          "time": {
+            "created": 1796717810945,
+            "ran": 1796717811548,
+            "completed": 1796717811587
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-965943a5db22d349",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b9fb6f001Wnsb5n9LtCU1hy"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b9fb6f001Wnsb5n9LtCU1hy]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b9fb6f001Wnsb5n9LtCU1hy]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254b9fb6f001Wnsb5n9LtCU1hy]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b9fb6f001Wnsb5n9LtCU1hy"
+            }
+          },
+          "time": {
+            "created": 1796717811075,
+            "ran": 1796717811550,
+            "completed": 1796717811581
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-93f0154889bd97ab",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254b9fb6f001Wnsb5n9LtCU1hy"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254b9fb6f001Wnsb5n9LtCU1hy]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254b9fb6f001Wnsb5n9LtCU1hy]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254b9fb6f001Wnsb5n9LtCU1hy]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254b9fb6f001Wnsb5n9LtCU1hy"
+            }
+          },
+          "time": {
+            "created": 1796717811226,
+            "ran": 1796717811551,
+            "completed": 1796717812064
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 714,
+        "output": 149,
+        "reasoning": 0,
+        "cache": {
+          "read": 134144,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254ba197c001kgFKIvZd2zC7W5",
+      "time": {
+        "created": 1796717812101,
+        "firstToken": 1796717819031,
+        "streamed": 1796717828682,
+        "completed": 1796717829051
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254ba197c001kgFKIvZd2zC7W5]",
+          "native": {
+            "redacted": "reasoning-native:msg_254ba197c001kgFKIvZd2zC7W5"
+          },
+          "time": {
+            "created": 1796717819031,
+            "completed": 1796717828675
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8fa39d8b91768c55",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254ba197c001kgFKIvZd2zC7W5"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254ba197c001kgFKIvZd2zC7W5]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254ba197c001kgFKIvZd2zC7W5"
+            }
+          },
+          "time": {
+            "created": 1796717827131,
+            "ran": 1796717828681,
+            "completed": 1796717829050
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2371,
+        "output": 375,
+        "reasoning": 1566,
+        "cache": {
+          "read": 134656,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254ba5bca001f717IEmdoEJwqN",
+      "time": {
+        "created": 1796717829074,
+        "firstToken": 1796717835211,
+        "streamed": 1796717838903,
+        "completed": 1796717840299
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254ba5bca001f717IEmdoEJwqN]",
+          "native": {
+            "redacted": "reasoning-native:msg_254ba5bca001f717IEmdoEJwqN"
+          },
+          "time": {
+            "created": 1796717835212,
+            "completed": 1796717838895
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b3d5f2128efdac28",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254ba5bca001f717IEmdoEJwqN"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254ba5bca001f717IEmdoEJwqN]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254ba5bca001f717IEmdoEJwqN]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254ba5bca001f717IEmdoEJwqN]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254ba5bca001f717IEmdoEJwqN"
+            }
+          },
+          "time": {
+            "created": 1796717838282,
+            "ran": 1796717838897,
+            "completed": 1796717839853
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a5192a7eb2d06cfb",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254ba5bca001f717IEmdoEJwqN"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254ba5bca001f717IEmdoEJwqN]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254ba5bca001f717IEmdoEJwqN]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254ba5bca001f717IEmdoEJwqN]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254ba5bca001f717IEmdoEJwqN"
+            }
+          },
+          "time": {
+            "created": 1796717838348,
+            "ran": 1796717838899,
+            "completed": 1796717839407
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b5669b7e78fdd1a1",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254ba5bca001f717IEmdoEJwqN"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254ba5bca001f717IEmdoEJwqN]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254ba5bca001f717IEmdoEJwqN]",
+                "mime": "image/jpeg",
+                "name": "[redacted:tool-file-name:msg_254ba5bca001f717IEmdoEJwqN]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254ba5bca001f717IEmdoEJwqN"
+            }
+          },
+          "time": {
+            "created": 1796717838515,
+            "ran": 1796717838900,
+            "completed": 1796717840297
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2563,
+        "output": 151,
+        "reasoning": 505,
+        "cache": {
+          "read": 136704,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254ba87b8001zulWOAqfhX4jvF",
+      "time": {
+        "created": 1796717840321,
+        "firstToken": 1796717849471,
+        "streamed": 1796717850124,
+        "completed": 1796717850141
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-94af9a97218d8fae",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254ba87b8001zulWOAqfhX4jvF"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254ba87b8001zulWOAqfhX4jvF]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254ba87b8001zulWOAqfhX4jvF]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254ba87b8001zulWOAqfhX4jvF]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254ba87b8001zulWOAqfhX4jvF"
+            }
+          },
+          "time": {
+            "created": 1796717849472,
+            "ran": 1796717850121,
+            "completed": 1796717850131
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9a33d9b993e5976e",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254ba87b8001zulWOAqfhX4jvF"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254ba87b8001zulWOAqfhX4jvF]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254ba87b8001zulWOAqfhX4jvF]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254ba87b8001zulWOAqfhX4jvF]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254ba87b8001zulWOAqfhX4jvF"
+            }
+          },
+          "time": {
+            "created": 1796717849662,
+            "ran": 1796717850122,
+            "completed": 1796717850135
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8b4e619ffe798771",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254ba87b8001zulWOAqfhX4jvF"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254ba87b8001zulWOAqfhX4jvF]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254ba87b8001zulWOAqfhX4jvF]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254ba87b8001zulWOAqfhX4jvF]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254ba87b8001zulWOAqfhX4jvF"
+            }
+          },
+          "time": {
+            "created": 1796717849824,
+            "ran": 1796717850123,
+            "completed": 1796717850140
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 4847,
+        "output": 148,
+        "reasoning": 0,
+        "cache": {
+          "read": 139264,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254baae2b001ixFPJ1y8ExnEvc",
+      "time": {
+        "created": 1796717850163,
+        "firstToken": 1796717856054,
+        "streamed": 1796717856922,
+        "completed": 1796717856942
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8081d63d4aeba624",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254baae2b001ixFPJ1y8ExnEvc"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254baae2b001ixFPJ1y8ExnEvc]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254baae2b001ixFPJ1y8ExnEvc]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254baae2b001ixFPJ1y8ExnEvc]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254baae2b001ixFPJ1y8ExnEvc"
+            }
+          },
+          "time": {
+            "created": 1796717856055,
+            "ran": 1796717856915,
+            "completed": 1796717856932
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-876a2e66738d1755",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254baae2b001ixFPJ1y8ExnEvc"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254baae2b001ixFPJ1y8ExnEvc]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254baae2b001ixFPJ1y8ExnEvc]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254baae2b001ixFPJ1y8ExnEvc]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254baae2b001ixFPJ1y8ExnEvc"
+            }
+          },
+          "time": {
+            "created": 1796717856253,
+            "ran": 1796717856916,
+            "completed": 1796717856936
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-92078a6b467669b0",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254baae2b001ixFPJ1y8ExnEvc"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254baae2b001ixFPJ1y8ExnEvc]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254baae2b001ixFPJ1y8ExnEvc]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254baae2b001ixFPJ1y8ExnEvc]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254baae2b001ixFPJ1y8ExnEvc"
+            }
+          },
+          "time": {
+            "created": 1796717856503,
+            "ran": 1796717856917,
+            "completed": 1796717856928
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-af0ed0b11fe370ba",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254baae2b001ixFPJ1y8ExnEvc"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254baae2b001ixFPJ1y8ExnEvc]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_254baae2b001ixFPJ1y8ExnEvc]",
+                "mime": "image/png",
+                "name": "[redacted:tool-file-name:msg_254baae2b001ixFPJ1y8ExnEvc]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254baae2b001ixFPJ1y8ExnEvc"
+            }
+          },
+          "time": {
+            "created": 1796717856504,
+            "ran": 1796717856920,
+            "completed": 1796717856941
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1321,
+        "output": 196,
+        "reasoning": 0,
+        "cache": {
+          "read": 143872,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254bac8bb001fc3OpKhqR01Bap",
+      "time": {
+        "created": 1796717856964,
+        "firstToken": 1796717863063,
+        "streamed": 1796717866958,
+        "completed": 1796717866972
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254bac8bb001fc3OpKhqR01Bap]",
+          "native": {
+            "redacted": "reasoning-native:msg_254bac8bb001fc3OpKhqR01Bap"
+          },
+          "time": {
+            "created": 1796717863064,
+            "completed": 1796717866954
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a2f4f6bca0081562",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254bac8bb001fc3OpKhqR01Bap"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254bac8bb001fc3OpKhqR01Bap]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254bac8bb001fc3OpKhqR01Bap"
+            }
+          },
+          "time": {
+            "created": 1796717865997,
+            "ran": 1796717866957,
+            "completed": 1796717866971
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1734,
+        "output": 181,
+        "reasoning": 565,
+        "cache": {
+          "read": 144896,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254baefed001V6QXMy1clbugt4",
+      "time": {
+        "created": 1796717867000,
+        "firstToken": 1796717872588,
+        "streamed": 1796717874683,
+        "completed": 1796717875041
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254baefed001V6QXMy1clbugt4]",
+          "native": {
+            "redacted": "reasoning-native:msg_254baefed001V6QXMy1clbugt4"
+          },
+          "time": {
+            "created": 1796717872588,
+            "completed": 1796717874680
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9bdd7b61b2316f3f",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_254baefed001V6QXMy1clbugt4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_254baefed001V6QXMy1clbugt4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_254baefed001V6QXMy1clbugt4"
+            }
+          },
+          "time": {
+            "created": 1796717873863,
+            "ran": 1796717874682,
+            "completed": 1796717875039
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1121,
+        "output": 252,
+        "reasoning": 168,
+        "cache": {
+          "read": 146432,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254bb0f70001pmJc7oOl0xl2yM",
+      "time": {
+        "created": 1796717875065,
+        "firstToken": 1796717880779,
+        "streamed": 1796717885035,
+        "completed": 1796717885036
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "hy4-flash-free",
+        "providerID": "opencode"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_254bb0f70001pmJc7oOl0xl2yM]",
+          "native": {
+            "redacted": "reasoning-native:msg_254bb0f70001pmJc7oOl0xl2yM"
+          },
+          "time": {
+            "created": 1796717880780,
+            "completed": 1796717885032
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_254bb0f70001pmJc7oOl0xl2yM]"
+        }
+      ],
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 628,
+        "output": 581,
+        "reasoning": 293,
+        "cache": {
+          "read": 147456,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_254bb3677001GA2xBqgDmJeZ78",
+      "time": {
+        "created": 1796717885047
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    }
+  ]
+}

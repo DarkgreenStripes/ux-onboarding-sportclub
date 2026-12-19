@@ -1,0 +1,36 @@
+{"command":"file.open","ok":true,"result":{"index":1,"repairs":[],"summary":{"images":0,"layers":546,"name":"storyboard","pages":1}},"step":0}
+{"command":"node.get","ok":true,"result":{"characters":"open / ok / none / confirm","id":20,"name":"Nota S2"},"step":1}
+{"command":"node.get","ok":true,"result":{"characters":"invalid / ok","id":38,"name":"Nota S3"},"step":2}
+{"command":"node.get","ok":true,"result":{"characters":"terminal","id":56,"name":"Nota E1"},"step":3}
+{"command":"node.get","ok":true,"result":{"characters":"ok / confirm / back","id":74,"name":"Nota S4"},"step":4}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":92,"name":"Nota S5"},"step":5}
+{"command":"node.get","ok":true,"result":{"characters":"clear / back","id":110,"name":"Nota S6"},"step":6}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":128,"name":"Nota S7"},"step":7}
+{"command":"node.get","ok":true,"result":{"characters":"delete","id":146,"name":"Nota S8"},"step":8}
+{"command":"node.get","ok":true,"result":{"characters":"Long press to select · drag to mark more","id":410,"name":"Nota marked"},"step":9}
+{"command":"node.get","ok":true,"result":{"characters":"select / delete / add","id":461,"name":"Nota S9"},"step":10}
+{"command":"node.get","ok":true,"result":{"characters":"Long press to select · drag to mark more","id":487,"name":"Nota marked"},"step":11}
+{"command":"node.get","ok":true,"result":{"characters":"select / delete / add","id":546,"name":"Nota S10"},"step":12}
+{"command":"node.get","ok":true,"result":{"characters":"delete","id":565,"name":"Nota S11"},"step":13}
+{"command":"node.get","ok":true,"result":{"characters":"S2→S9","id":572,"name":"Punta S2-grid->S9"},"step":14}
+{"command":"node.get","ok":true,"result":{"characters":"S9→S10","id":575,"name":"Punta S9->S10"},"step":15}
+{"command":"node.get","ok":true,"result":{"characters":"S9→S11","id":578,"name":"Punta S9->S11"},"step":16}
+{"command":"node.get","ok":true,"result":{"characters":"S11→S2","id":581,"name":"Punta S11->S2"},"step":17}
+{"command":"node.get","ok":true,"result":{"characters":"S3→E1 ! invalid","id":291,"name":"Etiqueta S3-create->E1"},"step":18}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":293,"name":"Etiqueta S1-manage->S2"},"step":19}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":296,"name":"Etiqueta S2-row->S4"},"step":20}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":299,"name":"Etiqueta S2-add->S3"},"step":21}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":302,"name":"Etiqueta S2-search->S6"},"step":22}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":305,"name":"Etiqueta S6-clear->S2"},"step":23}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":308,"name":"Etiqueta S6-back->S2"},"step":24}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":311,"name":"Etiqueta S7-add->S3"},"step":25}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":314,"name":"Etiqueta S3-create->S2"},"step":26}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":317,"name":"Etiqueta S4-edit->S5"},"step":27}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":320,"name":"Etiqueta S4-back->S2"},"step":28}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":323,"name":"Etiqueta S4-delete->S8"},"step":29}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":326,"name":"Etiqueta S8-confirm->S2"},"step":30}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":329,"name":"Etiqueta S5-save->S4"},"step":31}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":573,"name":"Etiqueta S2-grid->S9"},"step":32}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":576,"name":"Etiqueta S9->S10"},"step":33}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":579,"name":"Etiqueta S9->S11"},"step":34}
+{"command":"node.get","ok":true,"result":{"characters":"ok","id":582,"name":"Etiqueta S11->S2"},"step":35}
