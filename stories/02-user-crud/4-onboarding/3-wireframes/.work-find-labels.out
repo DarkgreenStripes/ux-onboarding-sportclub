@@ -1,4 +1,5 @@
-{"command":"file.open","ok":true,"result":{"index":1,"repairs":[],"summary":{"images":0,"layers":577,"name":"storyboard","pages":1}},"step":0}
-{"command":"node.find","ok":true,"result":{"ids":[20,601,38,56,74,92,110,128,613,146,410,461,606,487,546,565],"total":16},"step":1}
+{"command":"file.open","ok":true,"result":{"index":1,"repairs":[],"summary":{"images":0,"layers":588,"name":"storyboard","pages":1}},"step":0}
+{"command":"node.find","ok":true,"result":{"ids":[38,74,92,128,146,565],"total":6},"step":1}
 {"command":"node.find","ok":true,"result":{"ids":[572,575,578,581],"total":4},"step":2}
 {"command":"node.find","ok":true,"result":{"ids":[291,293,296,299,302,305,308,311,314,317,320,323,326,329,573,576,579,582],"total":18},"step":3}
+{"command":"node.find","ok":true,"result":{"ids":[636],"total":1},"step":4}
