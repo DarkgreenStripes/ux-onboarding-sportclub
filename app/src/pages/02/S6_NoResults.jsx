@@ -33,9 +33,8 @@ export default function S6NoResults({ navigate, query, setQuery }) {
         onRole={() => null}
         onSearch={() => null}
         onDeleteFilters={clear}
-        roleOptions={['Owner', 'Coach', 'Athlete', 'Staff', 'Admin', 'Regular user']}
       />
-      <Text style={s.subtitle}>{`0 resultados para «${term || 'zzz'}»`}</Text>
+      <Text style={s.subtitle}>{`0 results for "${term || 'zzz'}"`}</Text>
     </ScreenTemplate>
   )
 }

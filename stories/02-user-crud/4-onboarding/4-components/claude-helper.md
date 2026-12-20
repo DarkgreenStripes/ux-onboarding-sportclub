@@ -285,3 +285,29 @@ Con estos dos archivos ya no queda ninguna hipótesis abierta que dependa de có
 - Not implemented: changing the 250 ms O1 timing, 2-scroll structure, O1 indexes/order, route key,
   exact onboarding copy/keys, dependencies/router/TypeScript/hex.
 - Emulator acceptance remains pending; no layout fix is declared solved without fresh measurements.
+
+- 2026-12-20 (Fase 1): added `components/molecules/ActionRow.jsx` and replaced the action pairs in
+  S4, S9 and S10. Emulator bounds: S4 Edit `[100,817][481,874]` / Delete `[601,817][982,874]`;
+  S9 and S10 Delete/Add rows also equal-height. Certified in `*_actionrow_audit_emulator.png`.
+- 2026-12-20 (Fase 2): `lib/validation.js` now exports `normalizeEmail` and `isFutureDate`, trims
+  email/name, rejects future join dates, and `App.jsx saveUser` normalizes before storing. Direct
+  check: future 21/12/2026 -> "Join date cannot be in the future."; `' Test.User@GMAIL.COM '` ->
+  `test.user@gmail.com`; duplicate -> "Invalid email; already used." On emulator, a Create with
+  spaces/mixed case showed `test.user@gmail.com` in S4 (`S4_normalized_profile_audit_emulator.png`).
+- 2026-12-20 (Fase 3): added `SelectField.jsx` and `DateField.jsx`; `UserForm` and `SearchFilters`
+  use them. Filter roles now come from `roles.json` (verified list Regular user/Athlete/Staff/
+  Coach/Owner/Admin). Calendar is Monday-first with Mo–Su row; UI hierarchy shows 19–20 Dec 2026
+  `enabled=true` and 21/22/31 Dec `enabled=false`. S5 keeps "Enter join date".
+- 2026-12-20 (Fase 4): `TextField` and `LabeledField` accept and forward `keyboardType`,
+  `autoCapitalize`, `autoCorrect`, `autoComplete`, `maxLength`; `UserForm` sets the email and name
+  props. Emulator screenshot `S5_email_keyboard_audit_emulator.png` shows `@`, lowercase letters
+  and no autocorrect underline.
+- 2026-12-20 (aparte): footer uses `layout.pageGutter`; placeholders use `colors.muted`; removed
+  all `note` props from S2/S9/S10/S11 and the duplicate "My Users" title from S9/S10; deleting the
+  last user in S10/S11 now routes to S7. S6 copy is English. `prompt.md` unchanged.
+- 2026-12-20 (emulator certification): fresh `pm clear host.exp.exponent`, Expo Go 8090, 1080×2400.
+  O1 three steps exact and unchanged; O2 tip on S9 with valid bounds; O3 banner exact, `Start empty`,
+  S7 `?` reopen and `Load examples`; E1 five errors and Cancel->S3; grid metrics stable
+  `371.4/371.4/371.4` with `first-tile-host 115` after create, delete-all and load-examples.
+  Full commands/results in `transcripts/second-audit-four-phases-emulator.txt`; captures listed in
+  `screenshots/CAPTURES.md`. No dependency, router, TypeScript or hex-in-component change.

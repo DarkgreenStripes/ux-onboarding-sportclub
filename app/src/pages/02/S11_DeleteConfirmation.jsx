@@ -11,7 +11,6 @@ export default function S11DeleteConfirmation({ navigate, selectedCount, confirm
       id="S11 · Delete confirmation"
       title="Delete confirmation"
       compactBrand
-      note="delete"
       tabs={
         <BottomTabs items={TABS} active="MyUsers" onSelect={(tab) => {
           if (tab === 'MyUsers') navigate('S2')

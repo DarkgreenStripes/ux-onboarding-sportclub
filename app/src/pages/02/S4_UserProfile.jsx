@@ -1,6 +1,6 @@
 // S4 · User profile — detail with Edit, Delete and Back.
 import { Text, View } from 'react-native'
-import Button from '../../components/atoms/Button'
+import ActionRow from '../../components/molecules/ActionRow'
 import BottomTabs from '../../components/organisms/BottomTabs'
 import UserRow from '../../components/molecules/UserRow'
 import ScreenTemplate from '../../components/templates/ScreenTemplate'
@@ -22,7 +22,7 @@ export default function S4UserProfile({ navigate, users, selectedId, setPendingD
           if (tab === 'Dashboard') navigate('S1')
         }} />
       }
-      footer={<Button label="Back" variant="secondary" onPress={() => navigate('S2')} />}
+      footer={<ActionRow actions={[{ label: 'Back', variant: 'secondary', onPress: () => navigate('S2') }]} />}
     >
       {user ? (
         <>
@@ -33,10 +33,14 @@ export default function S4UserProfile({ navigate, users, selectedId, setPendingD
             <Text style={s.subtitle}>{`Role: ${user.role}`}</Text>
             <Text style={s.subtitle}>{`Join: ${user.joinDate}`}</Text>
           </View>
-          <View style={{ flexDirection: 'row', gap: 8 }}>
-            <Button label="Edit" onPress={() => startEdit(user)} />
-            <Button label="Delete" variant="destructive" onPress={() => { setPendingDelete({ type: 'single', id: user.id }); navigate('S8') }} />
-          </View>
+          <ActionRow actions={[
+            { label: 'Edit', onPress: () => startEdit(user) },
+            {
+              label: 'Delete',
+              variant: 'destructive',
+              onPress: () => { setPendingDelete({ type: 'single', id: user.id }); navigate('S8') },
+            },
+          ]} />
         </>
       ) : (
         <Text style={s.muted}>No user selected</Text>

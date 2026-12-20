@@ -15,6 +15,7 @@ import {
 } from './lib/onboarding'
 import { buildO1Steps } from './tours/O1Tour'
 import { setLayoutScreen } from './lib/layout-log'
+import { normalizeEmail } from './lib/validation'
 import { s, colors } from './theme'
 
 import S1RequestLink from './pages/01/S1_RequestLink'
@@ -183,12 +184,19 @@ function AppContent({ startTour }) {
   }
 
   const saveUser = (values) => {
+    const clean = {
+      ...values,
+      name: values.name.trim(),
+      lastName: values.lastName.trim(),
+      email: normalizeEmail(values.email),
+      joinDate: values.joinDate.trim(),
+    }
     if (editingId) {
-      setUsers((prev) => prev.map((u) => (u.id === editingId ? { ...u, ...values } : u)))
+      setUsers((prev) => prev.map((u) => (u.id === editingId ? { ...u, ...clean } : u)))
       setRoute('S4')
     } else {
       const id = Date.now()
-      setUsers((prev) => [...prev, { id, ...values }])
+      setUsers((prev) => [...prev, { id, ...clean }])
       setSelectedId(id)
       setRoute('S2')
     }

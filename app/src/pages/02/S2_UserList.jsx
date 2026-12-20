@@ -58,7 +58,6 @@ export default function S2UserList({
       id="S2 · User list"
       title="My Users"
       compactBrand
-      note="open / add"
       tabs={
         <BottomTabs
           items={TABS}
@@ -112,7 +111,6 @@ export default function S2UserList({
             onRole={setDraftRole}
             selectedRole={draftRole}
             selectedDate={draftDate}
-            roleOptions={['Owner', 'Coach', 'Athlete', 'Staff', 'Admin', 'Regular user']}
             onSearch={runSearch}
             onDeleteFilters={() => {
               setQuery('')

@@ -1,13 +1,10 @@
 // S10 · All selected — same grid with every visible tile marked and Select all active.
-import { Text, View } from 'react-native'
-import Button from '../../components/atoms/Button'
+import ActionRow from '../../components/molecules/ActionRow'
 import BottomTabs from '../../components/organisms/BottomTabs'
 import SearchFilters from '../../components/molecules/SearchFilters'
 import SelectAllButton from '../../components/molecules/SelectAllButton'
-import MassDeleteButton from '../../components/molecules/MassDeleteButton'
 import SelectionGrid from '../../components/organisms/SelectionGrid'
 import ScreenTemplate from '../../components/templates/ScreenTemplate'
-import { s } from '../../theme'
 
 const TABS = ['Dashboard', 'Notifications', 'Profile', 'MyUsers']
 
@@ -17,7 +14,6 @@ export default function S10AllSelected({ navigate, users, selected, onToggle, on
       id="S10 · All selected"
       title="All selected"
       compactBrand
-      note="selected / delete / add"
       tabs={
         <BottomTabs items={TABS} active="MyUsers" onSelect={(tab) => {
           if (tab === 'MyUsers') navigate('S2')
@@ -26,22 +22,20 @@ export default function S10AllSelected({ navigate, users, selected, onToggle, on
         }} />
       }
       footer={
-        <View style={{ flexDirection: 'row', gap: 8, justifyContent: 'space-between' }}>
-          <MassDeleteButton onPress={onMassDelete} />
-          <Button label="+ Add New User" onPress={() => navigate('S3')} />
-        </View>
+        <ActionRow actions={[
+          { label: 'Delete', variant: 'destructive', onPress: onMassDelete },
+          { label: '+ Add New User', onPress: () => navigate('S3') },
+        ]} />
       }
     >
-      <Text style={s.title}>My Users</Text>
       <SearchFilters
         query=""
         onQuery={() => null}
         onDate={() => null}
         onRole={() => null}
         onSearch={() => null}
-        roleOptions={['Owner', 'Coach', 'Athlete', 'Staff', 'Admin', 'Regular user']}
       />
-      <SelectAllButton allSelected={allSelected} onPress={onSelectAll} />
+      <ActionRow actions={[{ node: <SelectAllButton allSelected={allSelected} onPress={onSelectAll} /> }]} />
       <SelectionGrid users={users} selected={selected} selectionMode onToggle={onToggle} onLongPress={onLongPress} />
     </ScreenTemplate>
   )

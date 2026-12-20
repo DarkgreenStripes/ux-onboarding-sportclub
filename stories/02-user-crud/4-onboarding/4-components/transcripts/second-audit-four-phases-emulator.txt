@@ -1,0 +1,154 @@
+Second audit — four phases — emulator verification (2026-12-20)
+================================================================
+Device: emulator-5554, 1080x2400, Expo Go host.exp.exponent, port 8090.
+All bounds below come from `uiautomator dump`, not from scaled screenshots.
+Helpers: /tmp/opencode/emulator-helpers.sh (dump, texts, tap_text).
+
+BUILD (no emulator)
+-------------------
+$ cd app && npx expo export --platform android --output-dir /tmp/opencode/audit-build2
+  Android Bundled 4921ms index.js (781 modules)
+  Exported: /tmp/opencode/audit-build2   -> OK, no syntax errors.
+
+$ node --input-type=module - <<'JS' (pure validation check)
+  future 21/12/2026 rejected: Join date cannot be in the future.
+  today 20/12/2026 accepted: null
+  trailing space email normalized: "test@gmail.com"
+  duplicate detection: Invalid email; already used.
+
+FRESH START (flags cleared)
+---------------------------
+$ adb reverse tcp:8090 tcp:8090
+  8090
+$ adb shell pm clear host.exp.exponent
+$ adb shell am start -a android.intent.action.VIEW -d "exp://127.0.0.1:8090"
+  Expo dev menu shown -> Continue -> Reload.
+$ texts:
+  S1 · OWNER HOME [53,556][1028,599]
+  I want to manage my users [100,1141][982,1198]
+
+O1 UNCHANGED (3 steps, exact copy)
+----------------------------------
+$ adb shell input tap 541 1169
+  1 of 3 · Add your first user here. They get an email to log in. [168,1311][913,1433]
+  Skip tour [168,1465][330,1519]; Next [829,1465][913,1519]
+  capture: S2_O1_step1_audit_emulator.png
+$ tap Next
+  2 of 3 · Press and hold a tile to select several users. [168,668][913,790]
+  capture: S2_O1_step2_audit_emulator.png
+$ tap Next
+  3 of 3 · Use filters when the club grows. [168,1325][913,1386]
+  capture: S2_O1_step3_audit_emulator.png
+$ tap Skip tour -> S2, tour gone.
+  S2 · USER LIST [53,148][1028,191]; My Users [53,204][1028,307]
+  NO "open / add" note after the title -> note removed.
+
+DECISION 4 — ROLES UNIFIED WITH roles.json (S2 Select Role)
+-----------------------------------------------------------
+$ tap "Select Role"
+  Regular user [53,1208][1028,1269]
+  Athlete [53,1365][1028,1426]
+  Staff [53,1523][1028,1584]
+  Coach [53,1680][1028,1741]
+  Owner [53,1838][1028,1899]
+  Admin [53,1995][1028,2056]
+  Cancel [102,2164][979,2221]
+  -> exact order of src/data/roles.json; hard-coded list gone.
+  capture: S2_role_options_audit_emulator.png
+
+DECISIONS 1 & 2 — MONDAY-FIRST CALENDAR, FUTURE DATES DISABLED
+--------------------------------------------------------------
+$ tap "Select Date"
+  Dec 2026 [355,1169][725,1272]
+  Mo [53,1309][193,1352]; Tu [192,1309][332,1352]; We [331,1309][471,1352]
+  Th [470,1309][611,1352]; Fr [610,1309][750,1352]; Sa [749,1309][889,1352]
+  Su [888,1309][1028,1352]
+  capture: S2_date_monday_audit_emulator.png
+$ uiautomator dump, attribute check on content-desc:
+  19/12/2026 enabled=true
+  20/12/2026 enabled=true   (today)
+  21/12/2026 enabled=false
+  22/12/2026 enabled=false
+  31/12/2026 enabled=false
+  -> future days disabled; Monday row present.
+
+FASE 2 + 4 — NORMALIZATION / KEYBOARD PROPS (S3 -> S4)
+------------------------------------------------------
+$ tap "+ Add New User" -> S3.
+$ type "Mary", "Jane" and " Test.User@GMAIL.COM " (leading+trailing spaces).
+  raw XML text: ' Test.User@GMAIL.COM '
+  capture: S3_email_typed_audit_emulator.png
+$ tap "DD/MM/YYYY", pick 20/12/2026 -> value 20/12/2026 [98,1121][324,1182].
+$ tap "e.g. Coach or Athlete" -> Coach.
+  capture: S3_filled_audit_emulator.png
+$ tap "Create" -> S2 (valid form accepted).
+$ tap the Mary Jane tile -> S4:
+  test.user@gmail.com [53,592][1028,653]
+  Role: Coach [53,653][1028,714]; Join: 20/12/2026 [53,714][1028,775]
+  -> email lowercased and trimmed, names trimmed.
+  capture: S4_normalized_profile_audit_emulator.png
+$ tap "Edit" -> S5; tap email field -> keyboard shown (dumpsys: mInputShown=true).
+  Screenshot S5_email_keyboard_audit_emulator.png shows the @ key, lowercase
+  qwerty letters and no autocorrect underline under the email value.
+  -> keyboardType=email-address, autoCapitalize=none, autoCorrect=false visible.
+
+FASE 1 — ACTIONROW HEIGHTS (S4 / S9 / S10)
+-------------------------------------------
+S4 Edit [100,817][481,874]; Delete [601,817][982,874] -> equal 57 px height.
+S4 Back [102,2107][978,2164] -> full width.
+S9 Delete [100,2107][481,2164]; + Add New User [601,2107][982,2164].
+S9 Select all [137,950][305,1011]; Cancel [603,952][978,1009].
+S10 Delete [100,2107][481,2164]; + Add New User [601,2107][982,2164].
+No duplicate "My Users" title on S9/S10 (only "Marked users"/"All selected").
+
+DECISION 3 — NOTE TEXTS REMOVED
+-------------------------------
+$ grep -rn 'note=' app/src -> no matches (S2/S9/S10/S11 clean).
+
+O2 ON S9
+--------
+$ long press (swipe 200 1180 -> 200 1180, 1200 ms) on an S2 tile -> S9:
+  Press and hold to select users · drag to mark more. [52,2029][1027,2090]
+  Got it [100,2164][981,2221]
+  capture: S9_O2_tip_audit_emulator.png
+$ tap "Got it" -> tip dismissed; S9 footer shows the equal-height ActionRow.
+  capture: S9_actionrow_audit_emulator.png
+
+S10 / S11 / S7 — SELECT ALL, DELETE ALL, ROUTE AFTER EMPTY
+-----------------------------------------------------------
+$ tap "Select all" -> S10; no duplicate title; Select all + footer actions.
+  capture: S10_actionrow_audit_emulator.png
+$ tap "Delete" -> S11:
+  Delete selected users? [52,1722][1027,1825]
+  9 users will be removed. [52,1856][1027,1917]
+  Cancel [102,1991][979,2048]; Confirm [100,2164][981,2221]
+  capture: S11_confirm_audit_emulator.png
+$ tap "Confirm" -> S7 (route after deleting ALL users, not S2):
+  S7 · NO USERS [53,148][1028,191]
+  Example data · Load 8 sample users to see how the grid works. [95,660][986,782]
+  Load examples [142,850][940,907]; Start empty [144,1018][936,1075]
+  capture: S7_empty_O3_audit_emulator.png
+$ tap "Start empty" -> banner/buttons gone; only "No users still. Add a new one!"
+  capture: S7_after_start_empty_audit_emulator.png
+$ tap "?" on S7 -> Show O3 example data help [424,2170][1002,2231].
+$ tap that item -> banner back; tap "Load examples" -> S2 with 8 users.
+
+GRID METRICS AFTER THE NEW SEARCHFILTERS (no regression)
+--------------------------------------------------------
+$ adb logcat -d -t 600 | grep '\[LAYOUT\]'
+  root 411.4; attach-filter 371.4; filter-row 371.4; attach-grid 371.4
+  grid-scroll 371.4; grid-host 371.4; first-tile-host 115
+  attach-footer 371.4 at x=20.2
+  -> clean values preserved after create, delete-all and load-examples.
+
+E1 VALIDATION SCREEN
+--------------------
+$ tap "+ Add New User", then "Create" with an empty form -> E1:
+  ! Name cannot be empty. [53,535][1028,583]
+  ! Last name cannot be empty. [53,832][1028,880]
+  ! Invalid email; already used. [53,1129][1028,1177]
+  ! Select a join date. [53,1426][1028,1474]
+  ! Select a role. [53,1724][1028,1772]
+  Cancel [102,2107][477,2164]; Create [601,2107][982,2164]
+  capture: E1_validation_audit_emulator.png
+$ tap "Cancel" -> S3 (correct Cancel route for the add flow).

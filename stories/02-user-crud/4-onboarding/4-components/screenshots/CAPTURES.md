@@ -1,6 +1,6 @@
 # Screenshot inventory
 
-Last reviewed: 19/12/2026. Wireframes are functional references only, not visual acceptance screenshots.
+Last reviewed: 20/12/2026 (second audit, four phases). Wireframes are functional references only, not visual acceptance screenshots.
 
 ## Real app captures (Expo Go / Android emulator `emulator-5554`, 1080×2400)
 
@@ -36,7 +36,7 @@ and a short tap opens S4 while only the 1-second long press re-enters S9; S6 sin
 control; S3/S5/E1 validation copy, Cancel placement and preserved values; MyUsers-only tab
 navigation; US1 button and US1-only `Back to US2`.
 
-## Still failing / not certified (exact failures in `../transcripts/emulator-verification.md`)
+## Still failing / not certified (HISTORICAL — superseded by the 2026-12-20 audit section below; exact old failures in `../transcripts/emulator-verification.md`)
 
 - S2/S7/S9 grid and filter geometry is unstable after Create: measured `grid-scroll` 371.4 dp clean
   vs **115 dp** after Create, `first-tile-host` 115 dp vs **35.4 dp**, `filter-row` 371.4 dp vs
@@ -47,3 +47,34 @@ navigation; US1 button and US1-only `Back to US2`.
   selects a user, and the S1 profile button is disabled, so the first-S9-open-with-no-selection
   case is unreachable.
 - O3 `Start empty` was not exercised because the S7 `?` cannot reopen the banner.
+
+## Second audit — four phases, verified on emulator 20/12/2026
+
+Fresh run: `pm clear host.exp.exponent`, Expo Go on `exp://127.0.0.1:8090`, 1080×2400.
+Commands and exact bounds are in `../transcripts/second-audit-four-phases-emulator.txt`.
+These captures supersede the historical failures listed above.
+
+| File | What it proves |
+| --- | --- |
+| `S2_O1_step1_audit_emulator.png` | O1 step 1 exact text and Skip/Next, unchanged. |
+| `S2_O1_step2_audit_emulator.png` | O1 step 2 exact text, unchanged. |
+| `S2_O1_step3_audit_emulator.png` | O1 step 3 exact text, unchanged. |
+| `S2_role_options_audit_emulator.png` | Select Role list is exactly `roles.json`: Regular user, Athlete, Staff, Coach, Owner, Admin. |
+| `S2_date_monday_audit_emulator.png` | Calendar with Monday-first row Mo Tu We Th Fr Sa Su; future days 21–31 Dec 2026 disabled (`enabled=false` in the UI hierarchy). |
+| `S3_email_typed_audit_emulator.png` | Email typed with leading/trailing spaces and mixed case; raw text `' Test.User@GMAIL.COM '`. |
+| `S3_filled_audit_emulator.png` | S3 with new DateField (`20/12/2026`) and SelectField (`Coach`). |
+| `S4_normalized_profile_audit_emulator.png` | Saved profile shows `test.user@gmail.com` and trimmed `Mary Jane`; Edit/Delete equal-height ActionRow. |
+| `S5_email_keyboard_audit_emulator.png` | Email keyboard with `@`, lowercase letters and no autocorrect underline. |
+| `S9_O2_tip_audit_emulator.png` | O2 modal with exact tip copy and `Got it` on first marked entry. |
+| `S9_actionrow_audit_emulator.png` | S9 footer Delete/Add and Select all/Cancel rows with valid bounds; no duplicate "My Users" title. |
+| `S10_actionrow_audit_emulator.png` | S10 footer Delete/Add and derived Select all; no duplicate title. |
+| `S11_confirm_audit_emulator.png` | S11 `Delete selected users?`, `Cancel` above `Confirm`, no note. |
+| `S7_empty_O3_audit_emulator.png` | Deleting all users routes to S7 with the exact O3 banner and both buttons. |
+| `S7_after_start_empty_audit_emulator.png` | `Start empty` dismisses the O3 banner; S7 `?` reopens it and `Load examples` returns to S2. |
+| `E1_validation_audit_emulator.png` | E1 with the five exact errors and Cancel/Create; Cancel returns to S3. |
+
+Certified in this pass: O1 copy/order; O2 tip; O3 banner, Start empty, `?` reopen and Load examples;
+role list unified; Monday calendar and disabled future dates; email/name normalization; keyboard
+props visible; `note` removal; duplicate title removal; ActionRow equal heights; delete-all routes
+to S7; clean grid metrics `371.4/371.4/371.4` with `first-tile-host 115` after create, delete and
+load examples. E1 messages and routes remain correct.

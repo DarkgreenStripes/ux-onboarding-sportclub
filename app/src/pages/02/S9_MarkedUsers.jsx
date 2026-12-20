@@ -1,10 +1,9 @@
 // S9 · Marked users — 3-column grid with circular checks, Select all and red Delete. O2 tip here.
 import { Modal, Pressable, Text, View } from 'react-native'
-import Button from '../../components/atoms/Button'
+import ActionRow from '../../components/molecules/ActionRow'
 import BottomTabs from '../../components/organisms/BottomTabs'
 import SearchFilters from '../../components/molecules/SearchFilters'
 import SelectAllButton from '../../components/molecules/SelectAllButton'
-import MassDeleteButton from '../../components/molecules/MassDeleteButton'
 import SelectionGrid from '../../components/organisms/SelectionGrid'
 import ScreenTemplate from '../../components/templates/ScreenTemplate'
 import { s } from '../../theme'
@@ -30,7 +29,6 @@ export default function S9MarkedUsers({
       id="S9 · Marked users"
       title="Marked users"
       compactBrand
-      note="O2 ends with Got it or the first selection; only Help can show it again."
       tabs={
         <BottomTabs items={TABS} active="MyUsers" onSelect={(tab) => {
           if (tab === 'MyUsers') navigate('S2')
@@ -39,34 +37,24 @@ export default function S9MarkedUsers({
         }} />
       }
       footer={
-        <View
-          style={{
-            flexDirection: 'row',
-            gap: 8,
-            justifyContent: selected.length > 0 ? 'space-between' : 'center',
-          }}
-        >
-          {selected.length > 0 ? <MassDeleteButton onPress={onMassDelete} /> : null}
-          <View style={selected.length > 0 ? null : { width: '100%' }}>
-            <Button label="+ Add New User" onPress={() => navigate('S3')} />
-          </View>
-        </View>
+        <ActionRow actions={[
+          ...(selected.length > 0 ? [{ label: 'Delete', variant: 'destructive', onPress: onMassDelete }] : []),
+          { label: '+ Add New User', onPress: () => navigate('S3') },
+        ]} />
       }
     >
-      <Text style={s.title}>My Users</Text>
       <SearchFilters
         query=""
         onQuery={() => null}
         onDate={() => null}
         onRole={() => null}
         onSearch={() => null}
-        roleOptions={['Owner', 'Coach', 'Athlete', 'Staff', 'Admin', 'Regular user']}
       />
       {selected.length > 0 ? (
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
-          <SelectAllButton allSelected={allSelected} onPress={onSelectAll} />
-          <Button label="Cancel" variant="secondary" onPress={onCancelSelection} />
-        </View>
+        <ActionRow actions={[
+          { node: <SelectAllButton allSelected={allSelected} onPress={onSelectAll} /> },
+          { label: 'Cancel', variant: 'secondary', onPress: onCancelSelection },
+        ]} />
       ) : null}
       <SelectionGrid
         users={users}
@@ -82,7 +70,7 @@ export default function S9MarkedUsers({
         <Pressable style={s.modalOverlay} onPress={onDismissO2}>
           <View style={[s.modalCard, { alignSelf: 'center' }]} accessibilityLabel="O2 tip">
             <Text style={s.subtitle}>Press and hold to select users · drag to mark more.</Text>
-            <Button label="Got it" onPress={onDismissO2} />
+            <ActionRow actions={[{ label: 'Got it', onPress: onDismissO2 }]} />
           </View>
         </Pressable>
       </Modal>

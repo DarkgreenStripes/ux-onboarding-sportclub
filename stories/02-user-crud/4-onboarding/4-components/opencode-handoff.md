@@ -1,5 +1,37 @@
 # Handoff to opencode: complete visual redesign
 
+## Segunda auditoría — cuatro fases, verificada en emulador (20/12/2026)
+
+Estado: **implementado y certificado en `emulator-5554` (1080×2400, Expo Go, puerto 8090)**.
+Evidencia completa: `transcripts/second-audit-four-phases-emulator.txt` y las capturas
+`*_audit_emulator.png` listadas en `screenshots/CAPTURES.md`.
+
+Fase 1 — `ActionRow` (nuevo) y filas de S4, S9, S10:
+  - S4 Edit `[100,817][481,874]` / Delete `[601,817][982,874]` (altura igual, 57 px).
+  - S9 Delete/Add y Select all/Cancel; S10 Delete/Add y Select all derivado.
+  - Sin título "My Users" duplicado en S9/S10.
+
+Fase 2 — validación y normalización (`lib/validation.js`, `App.jsx` `saveUser`):
+  - `normalizeEmail` e `isFutureDate` nuevos; fecha futura rechazada: "Join date cannot be in the future.".
+  - Email `' Test.User@GMAIL.COM '` guardado como `test.user@gmail.com`; nombres con `trim()`.
+  - Cancel de E1 vuelve a S3; sin cambios en claves AsyncStorage ni textos O1/O2/O3.
+
+Fase 3 — desplegables (`SelectField`, `DateField` nuevos; `UserForm`, `SearchFilters`):
+  - Roles de filtros = `roles.json` (Regular user, Athlete, Staff, Coach, Owner, Admin).
+  - Calendario lunes primero con fila Mo–Su; días futuros deshabilitados (`enabled=false`).
+  - S5 conserva "Enter join date".
+
+Fase 4 — props de teclado (`TextField`, `LabeledField`, `UserForm`):
+  - Email: `keyboardType="email-address"`, `autoCapitalize="none"`, `autoCorrect={false}`,
+    `autoComplete="email"`; nombre y apellido `autoCapitalize="words"`.
+  - Captura `S5_email_keyboard_audit_emulator.png`: teclado con `@`, minúsculas y sin subrayado.
+
+Aparte — `theme.js` usa `layout.pageGutter` en el footer; placeholders `colors.muted`; se
+eliminaron los `note` de S2/S9/S10/S11; borrar todos los usuarios en S11/S10 lleva a S7 (no S2).
+Métricas tras create, delete-all y load-examples: `attach-filter/filter-row/attach-grid 371.4`,
+`grid-scroll/grid-host 371.4`, `first-tile-host 115`, footer x=20.2. Sin regresión de layout.
+`4-components/prompt.md` permanece sin cambios. No se añadieron dependencias ni TypeScript.
+
 ## Correcciones aplicadas desde Claude (19/12/2026)
 
 - S2 now gives each O1 AttachStep host a numeric width:
