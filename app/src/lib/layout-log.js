@@ -6,6 +6,7 @@ export function setLayoutScreen(screen) {
 }
 
 export function logLayout(part, event) {
+  if (!__DEV__) return
   const { x, y, width, height } = event.nativeEvent.layout
   console.log(
     '[LAYOUT] ' +

@@ -203,6 +203,73 @@ const hostWidth = width - 2 * layout.pageGutter   // 411.4 − 40 = 371.4
 
 Con la medición de la Fase 0 (ancho del contenedor y de cada host) puedo cerrar la hipótesis 1.
 
+# Segunda Auditoría
+
+# Cierre de la auditoría: Fase 4 y tokens de tema
+
+Sigue siendo solo análisis: no he editado nada ni declaro nada arreglado.
+
+## 1. Fase 4: teclado y autocorrección (`LabeledField` y `TextField`)
+
+**Evidencia:** `LabeledField` solo pasa `label`, `value`, `onChange`, `error`, `placeholder` y `secure` al `TextField`. `TextField` solo reenvía esas mismas props al `TextInput`. No hay forma de pedir un teclado de email ni de desactivar la autocapitalización o la autocorrección.
+
+En Android, `TextInput` aplica por defecto `autoCapitalize="sentences"` con autocorrección. Eso explica la primera mayúscula y las sugerencias del teclado, y encaja con el espacio final que causa el fallo del `trim` que señalé antes. Que el email salga como `AUJHIDA@GMAIl.com` no se explica solo con esto: pudo ser bloqueo de mayúsculas o el propio teclado.
+
+**Propuesta (confianza alta, riesgo bajo):** props opcionales que se reenvían al `TextInput`, de modo que sin pasarlas el comportamiento actual no cambia.
+
+- Ambos componentes aceptan `keyboardType`, `autoCapitalize`, `autoCorrect`, `autoComplete` y `maxLength`.
+- `LabeledField` las reenvía a `TextField` sin tocar `label`, `error` ni `secure`.
+- `UserForm` las usa así:
+  - email: `keyboardType="email-address"`, `autoCapitalize="none"`, `autoCorrect={false}`, `autoComplete="email"`;
+  - nombre y apellido: `autoCapitalize="words"`.
+- El alta de US1 sigue sin pasar ninguna, así que no cambia.
+
+## 2. Tokens y estilos (`theme_1.js`)
+
+- **`layout.pageGutter` existe** y lo usan `s.content` y el `hostWidth` de S2. Confirmado.
+- **Inconsistencia menor:** `s.footer` sigue con `paddingHorizontal: 20` escrito a mano. Hoy coincide con el gutter (el log muestra el footer en x = 20.2), pero si cambias el token, el footer y el `hostWidth` del `AttachStep` dejarían de coincidir. Conviene que use `layout.pageGutter`. Es un cambio de una línea.
+- **Contraste de los placeholders:** `TextField` usa `colors.line` (`#D9D6CE`) sobre `surface` (`#FFFDFC`). Mi estimación es de ~1.5:1, muy por debajo del mínimo de 4.5:1 de `DESIGN.md`. `colors.muted` (`#68736F`) queda en torno a 4.9:1 y ya existe como token. El cambio afecta también a US1.
+- **Campos nuevos:** `s.input` y `s.inputError` se pueden reutilizar tal cual para `SelectField` y `DateField`. Como serán `Pressable`, necesitan `justifyContent: 'center'` y una fila para la flecha "▾". Los input nativos centran el texto solos y un `Pressable` no.
+- **Etiqueta:** los formularios usan el atom `Label` (probablemente `s.label`: 13 px, peso 700) y `SearchFilters` usa su propia etiqueta de 12 px y peso 600. Los campos nuevos deben usar `Label` para quedar iguales al resto del formulario. No he visto `Label.jsx`, así que esto es una suposición.
+- **Modales:** `s.modalOverlay` y `s.modalCard` sirven tal cual (hoja inferior de ancho completo). El overlay de `SearchFilters` no es pulsable, así que solo se cierra con Cancel o el botón atrás. Para que los desplegables se parezcan a S2, pueden hacer lo mismo; que cierren al tocar fuera es una mejora opcional.
+
+## 3. Plan final por fases
+
+| Fase | Contenido | Archivos |
+|---|---|---|
+| 1 | `ActionRow` y filas de S4, S9, S10 | `molecules/ActionRow.jsx` (nuevo); `pages/02/S4_UserProfile.jsx`, `S9_MarkedUsers.jsx`, `S10_AllSelected.jsx` |
+| 2 | Validación y normalización | `lib/validation.js`; `App.jsx` (`saveUser`); `pages/02/S3_AddUser.jsx`, `S5_EditUser.jsx`, `E1_ValidationErrors.jsx` |
+| 3 | Desplegables de fecha y rol | `molecules/SelectField.jsx` y `DateField.jsx` (nuevos); `organisms/UserForm.jsx` |
+| 4 | Props de teclado | `atoms/TextField.jsx`, `molecules/LabeledField.jsx`, `organisms/UserForm.jsx` |
+| Aparte | Gutter del footer, contraste de placeholders, `note`, título duplicado, ruta tras borrar todo | `theme.js`, `TextField.jsx`, `S2`, `S9`, `S10`, `S11`, `App.jsx` |
+
+Cada fase se puede revisar y probar por separado. La 3 depende de la 2 para que la validación y los desplegables coincidan, y la 4 solo toca `UserForm` por las props del email y los nombres.
+
+## 4. Tests y criterio de aceptación de la Fase 4
+
+- En el campo de email: aparece el teclado con `@`, no hay mayúscula automática ni subrayado de corrección, y un espacio final no rompe la validación (ya cubierto en Fase 2).
+- En nombre y apellido: cada palabra empieza en mayúscula.
+- Regresión en US1: el campo de email de S1 y los de contraseña de S2/E2 se comportan igual que hoy.
+- Si cambias el color del placeholder, revisar que el texto de ayuda sigue legible en S3, E1 y US1.
+
+## 5. Pendiente de ti
+
+Siguen abiertas las cuatro decisiones de antes:
+
+1. fecha futura: deshabilitar los días futuros en el selector y rechazarlos en validación;
+2. semana empezando en lunes con fila de días;
+3. quitar los textos `note` y el título "My Users" duplicado;
+4. lista de roles de los filtros: dejarla como está o unificarla con `roles.json`.
+
+Y una nueva:
+
+5. ¿Cambio el color de los placeholders de `colors.line` a `colors.muted`? Afecta a US1 y a US2.
+
+## 6. Estado de la auditoría
+
+Con estos dos archivos ya no queda ninguna hipótesis abierta que dependa de código que no haya visto, salvo `Label.jsx` (menor) y los tests con 2, 3 y 4 usuarios en S2, que siguen pendientes de ejecutar en el emulador. Cuando confirmes las decisiones, puedo ordenar los cambios fase por fase, listos para que los revises.
+
+
 # Correciones
 
 - 2026-12-19: added deterministic numeric widths to the three S2 `AttachStep` hosts using

@@ -196,9 +196,10 @@ function AppContent({ startTour }) {
   }
 
   const confirmDelete = () => {
-    setUsers((prev) => (pendingDelete?.type === 'bulk' ? [] : prev.filter((u) => u.id !== pendingDelete?.id)))
+    const next = pendingDelete?.type === 'bulk' ? [] : users.filter((u) => u.id !== pendingDelete?.id)
+    setUsers(next)
     setPendingDelete(null)
-    setRoute('S2')
+    setRoute(next.length === 0 ? 'S7' : 'S2')
   }
 
   const toggleSelected = (id) => {
@@ -218,9 +219,10 @@ function AppContent({ startTour }) {
   }
 
   const confirmMassDelete = () => {
-    setUsers((prev) => prev.filter((user) => !selectedIds.includes(user.id)))
+    const next = users.filter((user) => !selectedIds.includes(user.id))
+    setUsers(next)
     setSelectedIds([])
-    setRoute('S2')
+    setRoute(next.length === 0 ? 'S7' : 'S2')
   }
 
   const toggleOnboarding = async () => {

@@ -4,7 +4,6 @@ import Button from '../../components/atoms/Button'
 import BottomTabs from '../../components/organisms/BottomTabs'
 import UserForm from '../../components/organisms/UserForm'
 import ScreenTemplate from '../../components/templates/ScreenTemplate'
-import roles from '../../data/roles.json'
 import { validateUser, hasErrors } from '../../lib/validation'
 
 const TABS = ['Dashboard', 'Notifications', 'Profile', 'MyUsers']
@@ -34,7 +33,7 @@ export default function S3AddUser({ navigate, users, form, setForm, saveUser }) 
         </View>
       }
     >
-      <UserForm values={form} errors={{}} roleOptions={roles.filter((r) => r !== 'Owner' && r !== 'Regular user')} onChange={(k, v) => setForm({ ...form, [k]: v })} />
+      <UserForm values={form} errors={{}} onChange={(k, v) => setForm({ ...form, [k]: v })} />
       <View />
     </ScreenTemplate>
   )

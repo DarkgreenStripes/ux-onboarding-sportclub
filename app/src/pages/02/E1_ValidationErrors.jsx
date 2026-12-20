@@ -3,7 +3,6 @@ import Button from '../../components/atoms/Button'
 import BottomTabs from '../../components/organisms/BottomTabs'
 import UserForm from '../../components/organisms/UserForm'
 import ScreenTemplate from '../../components/templates/ScreenTemplate'
-import roles from '../../data/roles.json'
 import { validateUser, hasErrors } from '../../lib/validation'
 import { View } from 'react-native'
 
@@ -37,7 +36,7 @@ export default function E1ValidationErrors({ navigate, users, form, setForm, edi
         </View>
       }
     >
-      <UserForm values={form} errors={errors} roleOptions={roles.filter((r) => r !== 'Owner' && r !== 'Regular user')} onChange={(k, v) => setForm({ ...form, [k]: v })} />
+      <UserForm values={form} errors={errors} onChange={(k, v) => setForm({ ...form, [k]: v })} />
     </ScreenTemplate>
   )
 }

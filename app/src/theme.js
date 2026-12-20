@@ -157,7 +157,7 @@ export const s = StyleSheet.create({
     backgroundColor: tokens.canvas,
     borderTopWidth: 1,
     borderTopColor: tokens.line,
-    paddingHorizontal: 20,
+    paddingHorizontal: layout.pageGutter,
     paddingTop: 12,
     paddingBottom: 14,
     gap: 10,
